@@ -117,7 +117,19 @@
           "Effect Lab: build effects with sliders and a before/after preview, or describe them in plain words and let Gemini build them.",
           "Transcription with local Whisper, fully offline, or with Gemini or Soniox."
         ]
-      }
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/capiau-bd.webp",
+          "pt": "O catálogo de ações: 76 presets de vídeo, áudio e imagem que você liga no menu do botão direito.",
+          "en": "The action catalogue: 76 video, audio and image presets you switch on in the right-click menu."
+        },
+        {
+          "arq": "/assets/prints/capiau-bd-lab.webp",
+          "pt": "O Laboratório de Efeitos, para montar um preset com sliders, em FFmpeg puro ou descrevendo para a IA.",
+          "en": "The Effect Lab, to build a preset with sliders, as raw FFmpeg or by describing it to the AI."
+        }
+      ]
     },
     {
       "slug": "capiaudio",
