@@ -705,8 +705,7 @@
           "nome": "capiau-micuim",
           "publico": true,
           "pt": "Protótipo de um app que vai guardar o que você copia, digita e captura na tela, com busca, grafo e chat de IA.",
-          "en": "Prototype of an app that will keep what you copy, type and capture on screen, with search, a graph and an AI chat.",
-          "vazio": true
+          "en": "Prototype of an app that will keep what you copy, type and capture on screen, with search, a graph and an AI chat."
         },
         {
           "repo": "capIAu",
