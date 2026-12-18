@@ -16,7 +16,7 @@
       'junto.titulo': 'Construir junto',
       'junto.texto': 'Procuro gente para testar estas ferramentas em produção, contribuir com código e apoiar as que mais fazem falta. Se alguma delas resolve um problema seu, ou se você quer ajudar a levá-la mais longe, fale comigo.',
       'junto.email': 'E-mail',
-      'nav.outros': 'Mais repositórios', 'outros.titulo': 'Mais repositórios', 'outros.texto': 'Ferramentas menores, estudos e projetos pessoais. Os privados aparecem só com a descrição.', 'outros.privado': 'privado', 'outros.arquivado': 'arquivado',
+      'nav.outros': 'Mais repositórios', 'outros.titulo': 'Mais repositórios', 'outros.texto': 'Ferramentas menores, estudos e projetos pessoais. Os privados aparecem só com a descrição.', 'outros.privado': 'privado', 'outros.arquivado': 'arquivado', 'outros.vazio': 'código ainda não enviado',
       'proj.telas': 'Telas', 'proj.skills': 'Skills da coleção', 'skill.pronta': 'no repositório', 'skill.vem': 'em uso, entra em breve',
       'pe.feito': 'Feito à mão, em Goiás.',
       'card.site': 'site completo', 'card.pagina': 'conheça', 'card.demo': 'abrir a demo', 'card.repo': 'ver no GitHub',
@@ -40,7 +40,7 @@
       'junto.titulo': 'Build together',
       'junto.texto': "I'm looking for people to test these tools in real productions, contribute code, and back the ones most needed. If one of them solves a problem of yours, or you'd like to help take it further, get in touch.",
       'junto.email': 'Email',
-      'nav.outros': 'More repositories', 'outros.titulo': 'More repositories', 'outros.texto': 'Smaller tools, studies and personal projects. Private ones are listed with their description only.', 'outros.privado': 'private', 'outros.arquivado': 'archived',
+      'nav.outros': 'More repositories', 'outros.titulo': 'More repositories', 'outros.texto': 'Smaller tools, studies and personal projects. Private ones are listed with their description only.', 'outros.privado': 'private', 'outros.arquivado': 'archived', 'outros.vazio': 'code not pushed yet',
       'proj.telas': 'Screens', 'proj.skills': 'Skills in the collection', 'skill.pronta': 'in the repository', 'skill.vem': 'in use, coming soon',
       'pe.feito': 'Handmade in Goiás, Brazil.',
       'card.site': 'full site', 'card.pagina': 'learn more', 'card.demo': 'open the demo', 'card.repo': 'see on GitHub',
@@ -135,9 +135,9 @@
     const alvo = $('#outros-lista');
     if (!alvo || !dados.outros) return;
     alvo.innerHTML = dados.outros.map(b => `<section class="bloco"><h3>${esc(b[lang])}</h3><ul>${b.itens.map(i => {
-      const u = i.publico ? (i.link || gh(i.repo)) : '';
+      const u = i.publico && !i.vazio ? (i.link || gh(i.repo)) : '';
       const nome = u ? `<a href="${esc(u)}" rel="noopener">${esc(i.nome)}</a>` : `<span>${esc(i.nome)}</span>`;
-      const selos = (i.publico ? '' : `<em>${t('outros.privado')}</em>`) + (i.arquivado ? `<em>${t('outros.arquivado')}</em>` : '');
+      const selos = (i.publico ? '' : `<em>${t('outros.privado')}</em>`) + (i.vazio ? `<em>${t('outros.vazio')}</em>` : '') + (i.arquivado ? `<em>${t('outros.arquivado')}</em>` : '');
       return `<li><div class="titulo">${nome}${selos}</div><p>${esc(i[lang])}</p></li>`;
     }).join('')}</ul></section>`).join('');
   }

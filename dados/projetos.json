@@ -68,12 +68,12 @@
       "licenca": "GPL-3.0",
       "site": "https://fernangcortes.github.io/capiau-talho-v03/",
       "pt": {
-        "tag": "Decupagem e pré-edição com IA, no seu computador.",
-        "resumo": "Ilha de pré-edição para documentários e grandes acervos: transcrição, busca semântica, rostos, timeline multipista, áudio e exportação OTIO, XML e EDL. Roda local, sem GPU."
+        "tag": "Decupagem e pré-edição com IA, com o acervo no seu computador.",
+        "resumo": "Ilha de pré-edição para documentários e grandes acervos: transcrição, busca semântica, rostos, timeline multipista, áudio e exportação OTIO, XML e EDL. O acervo e a indexação ficam na sua máquina, sem precisar de GPU; a transcrição padrão é na nuvem."
       },
       "en": {
-        "tag": "AI logging and pre-editing, on your own computer.",
-        "resumo": "A pre-editing suite for documentaries and large archives: transcription, semantic search, faces, multitrack timeline, audio and OTIO, XML and EDL export. Runs locally, no GPU needed."
+        "tag": "AI logging and pre-editing, with the archive on your own computer.",
+        "resumo": "A pre-editing suite for documentaries and large archives: transcription, semantic search, faces, multitrack timeline, audio and OTIO, XML and EDL export. The archive and its indexing stay on your machine, with no GPU needed; transcription uses the cloud by default."
       },
       "prints": [
         {
@@ -97,7 +97,7 @@
         "resumo": "Converte, comprime, recorta, junta em lote, estabiliza e transcreve vídeo, áudio e imagem com dois cliques no Explorer, sem abrir editor e sem decorar comando de terminal.",
         "estado": "Versão 1.0.0, para Windows 10 e 11.",
         "recursos": [
-          "76 presets prontos: 33 de vídeo, 22 de áudio, 16 de imagem e 5 de lote, organizados em submenus que você reordena.",
+          "76 presets prontos: 33 de vídeo, 22 de áudio, 16 de imagem e 5 de lote, organizados em submenus que você personaliza.",
           "Entra no menu do botão direito sem pedir permissão de administrador.",
           "Usa a GPU quando há (NVIDIA, Intel ou AMD) e volta para a CPU sozinho quando um filtro exige.",
           "Vários arquivos selecionados viram uma fila só, numa janela só.",
@@ -110,7 +110,7 @@
         "resumo": "Convert, compress, trim, batch-join, stabilise and transcribe video, audio and images in two clicks from Explorer, without opening an editor or memorising terminal commands.",
         "estado": "Version 1.0.0, for Windows 10 and 11.",
         "recursos": [
-          "76 ready presets: 33 video, 22 audio, 16 image and 5 batch, in submenus you can rearrange.",
+          "76 ready presets: 33 video, 22 audio, 16 image and 5 batch, in submenus you can customise.",
           "Adds itself to the right-click menu without administrator rights.",
           "Uses the GPU when there is one (NVIDIA, Intel or AMD) and falls back to the CPU on its own when a filter needs it.",
           "Several selected files become one queue, in one window.",
@@ -183,7 +183,7 @@
         "recursos": [
           "Three ways to talk: one tap on the earbud button, voice-activated, or a Bluetooth PTT button.",
           "Priority: when the director or the producer speaks, the other voices duck.",
-          "Radio beeps at the start and end of each call, and a 3-second audio check before the shoot.",
+          "Radio beeps at the start and end of each transmission, and a 3-second audio check before the shoot day.",
           "Opus voice: about 25 MB of data for a shoot day with 2 hours of talk.",
           "On a location with no signal, one phone becomes the hub over the set's Wi-Fi.",
           "Password-protected channel and encrypted voice."
@@ -252,7 +252,8 @@
           "pt": "A lista de gravações.",
           "en": "The recordings list."
         }
-      ]
+      ],
+      "licenca": "GPL-3.0"
     },
     {
       "slug": "teleprompteria",
@@ -265,26 +266,26 @@
       "demo": "https://teleprompteria.vercel.app",
       "pt": {
         "tag": "Teleprompter que acompanha a sua voz, com copiloto de IA para o roteiro.",
-        "resumo": "Roda no navegador. Enquanto você fala, o texto rola junto; antes de gravar, um copiloto de IA sugere mudanças no roteiro, parágrafo por parágrafo, e você aceita ou recusa cada uma.",
+        "resumo": "Roda no navegador. Enquanto você fala, o texto rola junto; um copiloto de IA sugere mudanças no roteiro, parágrafo por parágrafo, e você aceita ou recusa cada uma.",
         "recursos": [
           "Rolagem por voz, com tolerância ajustável para não dar saltos.",
           "Copiloto com Gemini ou DeepSeek: mostra o antes e o depois de cada parágrafo, para aceitar ou recusar.",
           "Selecione um trecho e peça uma mudança só nele.",
           "Janela de projeção separada, sincronizada, com espelhamento horizontal e vertical.",
           "Mentor de palco: um assistente de oratória que comenta a sua fala.",
-          "Curso interativo de 12 lições e atalhos de teclado para tudo."
+          "Curso interativo de 12 lições e atalhos de teclado para as ações principais."
         ]
       },
       "en": {
         "tag": "A teleprompter that follows your voice, with an AI copilot for the script.",
-        "resumo": "Runs in the browser. As you speak, the text scrolls with you; before you record, an AI copilot suggests script changes paragraph by paragraph, and you accept or reject each one.",
+        "resumo": "Runs in the browser. As you speak, the text scrolls with you; an AI copilot suggests script changes paragraph by paragraph, and you accept or reject each one.",
         "recursos": [
           "Voice-driven scrolling, with adjustable tolerance so it doesn't jump.",
           "Copilot with Gemini or DeepSeek: shows each paragraph before and after, to accept or reject.",
           "Select a passage and ask for a change to that passage only.",
           "A separate, synced projection window with horizontal and vertical mirroring.",
           "Stage mentor: a speaking coach that comments on your delivery.",
-          "A 12-lesson interactive course, and keyboard shortcuts for everything."
+          "A 12-lesson interactive course, and keyboard shortcuts for the main actions."
         ]
       },
       "prints": [
@@ -306,7 +307,7 @@
       "pt": {
         "tag": "Mesa de controle no navegador para vMix, ATEM e câmeras PTZ.",
         "resumo": "Reúne numa só tela, aberta em qualquer computador da rede, o controle do vMix, da mesa de corte Blackmagic ATEM, das câmeras robóticas e dos retornos de vídeo. Você desenha a sua própria mesa.",
-        "estado": "Repositório vmix-controller; o projeto passou a se chamar OmniMix.",
+        "estado": "Em uso em produção, segundo o README. Antes se chamava vMix Controller.",
         "recursos": [
           "Canvas livre: posicione e redimensione botões, títulos e monitores como quiser.",
           "Tally de programa e preview em tempo real, do vMix e do ATEM.",
@@ -315,12 +316,12 @@
           "Enquadramento por região: segure Ctrl e desenhe o quadro 16:9 em cima da imagem.",
           "Retornos NDI, RTSP e WebSocket no navegador, e automação por linha do tempo."
         ],
-        "licencaTexto": "O README declara licença proprietária, de uso interno. O código está visível no GitHub, mas não é aberto."
+        "licencaTexto": "O README declara licença proprietária, interna da equipe do estúdio, e o repositório não tem arquivo de licença. O código está visível no GitHub, mas não é aberto."
       },
       "en": {
         "tag": "A browser control desk for vMix, ATEM and PTZ cameras.",
         "resumo": "Brings into one screen, open on any computer on the network, the control of vMix, the Blackmagic ATEM switcher, robotic cameras and video returns. You design your own desk.",
-        "estado": "Repository vmix-controller; the project is now called OmniMix.",
+        "estado": "In production use, according to the README. Formerly called vMix Controller.",
         "recursos": [
           "Free canvas: place and resize buttons, titles and monitors however you like.",
           "Live program and preview tally from vMix and ATEM.",
@@ -329,7 +330,7 @@
           "Region framing: hold Ctrl and draw the 16:9 frame over the picture.",
           "NDI, RTSP and WebSocket returns in the browser, and timeline automation."
         ],
-        "licencaTexto": "The README states a proprietary, internal-use licence. The code is visible on GitHub, but it is not open source."
+        "licencaTexto": "The README declares a proprietary licence, internal to the studio team, and the repository has no licence file. The code is visible on GitHub, but it is not open source."
       },
       "prints": [
         {
@@ -348,10 +349,10 @@
       "publico": false,
       "cor": "#fb923c",
       "pt": {
-        "tag": "Do material do evento à transmissão testada: pasta padrão, uma fonte de dados e geradores de preset do vMix, GCs e painel."
+        "tag": "Kit em fase de esqueleto para montar transmissões ao vivo: pasta padrão por evento, uma fonte de dados e modelos de preset do vMix, GCs e painel."
       },
       "en": {
-        "tag": "From the event's raw material to a tested live show: a standard folder, one data source and generators for the vMix preset, graphics and control panel."
+        "tag": "An early-stage kit for putting together live broadcasts: a standard folder per event, one data source and templates for the vMix preset, graphics and control panel."
       }
     },
     {
@@ -366,9 +367,9 @@
       "deploy": "https://deploy.workers.cloudflare.com/?url=https://github.com/fernangcortes/tela-mais",
       "pt": {
         "tag": "Streaming com a sua marca, na sua própria conta Cloudflare.",
-        "resumo": "Uma plataforma de vídeo sob demanda, no estilo das grandes, que cada produtora, escola ou coletivo instala na própria conta, com a própria marca. Site estático, sem framework e sem build.",
+        "resumo": "Uma plataforma de vídeo sob demanda, no estilo das grandes, que cada cliente instala na própria conta, com a própria marca. Site estático, sem framework e sem build, com funções serverless.",
         "estado": "Em construção (marco M6). Ainda não está pronto para produção.",
-        "licencaTexto": "Business Source License 1.1: uso em produção grátis abaixo de R$ 1 milhão por ano de faturamento ou orçamento da organização. Vira Apache-2.0 em 1º de outubro de 2030.",
+        "licencaTexto": "Business Source License 1.1. O uso em produção é grátis para organizações (somadas as afiliadas) com faturamento ou orçamento anual abaixo de R$ 1 milhão, instalado em conta própria e sem oferecer o software a terceiros como serviço. Acima disso, licença comercial. A versão 0.1.0 vira Apache-2.0 em 1º de outubro de 2030.",
         "recursos": [
           "Botão de instalação na Cloudflare e um assistente que guia identidade, acesso e vídeo.",
           "Vídeo no Bunny, no Cloudflare Stream ou em qualquer HLS, trocando sem mexer no código.",
@@ -380,9 +381,9 @@
       },
       "en": {
         "tag": "Streaming under your own brand, on your own Cloudflare account.",
-        "resumo": "A video-on-demand platform in the style of the big ones, that each production company, school or collective installs on its own account, with its own brand. Static site, no framework, no build step.",
+        "resumo": "A video-on-demand platform in the style of the big ones, that each client installs on its own account, with its own brand. Static site, no framework, no build step, with serverless functions.",
         "estado": "Under construction (milestone M6). Not ready for production yet.",
-        "licencaTexto": "Business Source License 1.1: free production use below R$ 1 million a year of the organisation's revenue or budget. Becomes Apache-2.0 on 1 October 2030.",
+        "licencaTexto": "Business Source License 1.1. Production use is free for organisations (counting affiliates) with annual revenue or budget below BRL 1 million, installed on their own account and not offered to third parties as a service. Above that, a commercial licence. Version 0.1.0 becomes Apache-2.0 on 1 October 2030.",
         "recursos": [
           "A Cloudflare install button and a setup assistant for identity, access and video.",
           "Video on Bunny, Cloudflare Stream or any HLS source, switched without touching code.",
@@ -419,10 +420,10 @@
       "publico": true,
       "cor": "#4ade80",
       "pt": {
-        "tag": "Catálogo de vídeo sob demanda sem framework, com busca no que é falado nos vídeos. Feito para os 69 títulos do CriaLab para o Goiás Tec."
+        "tag": "Catálogo interno de vídeo sob demanda, sem framework, com busca no que é falado nos vídeos. Feito para os 69 títulos do CriaLab para o Goiás Tec."
       },
       "en": {
-        "tag": "A no-framework video-on-demand catalogue that searches what is said inside the videos. Built for CriaLab's 69 titles for Goiás Tec."
+        "tag": "An internal video-on-demand catalogue, with no framework, that searches what is said inside the videos. Built for CriaLab's 69 titles for Goiás Tec."
       },
       "prints": [
         {
@@ -492,10 +493,10 @@
       "publico": false,
       "cor": "#e0457b",
       "pt": {
-        "tag": "Mantém a automação de rádio tocando quando a emissora troca o link do stream: acha o link real e grava num .m3u sempre atualizado."
+        "tag": "Mantém a automação de rádio tocando quando a emissora troca o link do stream: acha o link real, abre por uma ponte local no VLC e mantém um .m3u sempre atualizado."
       },
       "en": {
-        "tag": "Keeps radio automation playing when a station changes its stream link: finds the real link and writes it to an always-current .m3u."
+        "tag": "Keeps radio automation playing when a station changes its stream link: finds the real link, relays it through a local VLC bridge and keeps an always-current .m3u."
       }
     },
     {
@@ -535,7 +536,7 @@
         "recursos": [
           "Formato SKILL.md: funciona no Claude Code, no Google Antigravity e em outros agentes que leem esse formato.",
           "Instala para todos os projetos ou só para um.",
-          "Cada skill tem passo a passo, scripts e referências na própria pasta."
+          "Cada skill fica na própria pasta, com o passo a passo no SKILL.md; scripts e referências entram quando a skill precisa."
         ]
       },
       "en": {
@@ -545,15 +546,15 @@
         "recursos": [
           "SKILL.md format: works in Claude Code, Google Antigravity and other agents that read it.",
           "Install it for every project or just one.",
-          "Each skill keeps its steps, scripts and references in its own folder."
+          "Each skill lives in its own folder, with its steps in SKILL.md; scripts and references are added when a skill needs them."
         ]
       },
       "skills": [
         {
           "nome": "loggagem-backup-limpeza",
           "pronta": true,
-          "pt": "Loggagem do material, backup verificado por SHA-256 e limpeza de duplicatas sem risco de perder arquivo, em Windows, macOS e Linux.",
-          "en": "Logging the footage, SHA-256 verified backup and duplicate clean-up with no risk of losing a file, on Windows, macOS and Linux."
+          "pt": "Loggagem do material, backup verificado por SHA-256 e limpeza de duplicatas que só move para uma pasta de revisão: nada é apagado sem a sua aprovação. Windows, macOS e Linux.",
+          "en": "Logging the footage, SHA-256 verified backup and duplicate clean-up that only moves files to a review folder: nothing is deleted without your approval. Windows, macOS and Linux."
         },
         {
           "nome": "legendas-youtube",
@@ -564,8 +565,8 @@
         {
           "nome": "videos-de-app",
           "pronta": false,
-          "pt": "Vídeos-manual animados de um app, em Remotion: pílulas para celular e vídeo maior, telas em traço de desenho animado, mascote e trilha.",
-          "en": "Animated how-to videos of an app in Remotion: short phone clips and a longer video, cartoon-style screens, a mascot and a soundtrack."
+          "pt": "Vídeos-manual animados de um app, em Remotion ou HyperFrames: pílulas para celular e vídeo maior, telas em traço de desenho animado, mascote e trilha.",
+          "en": "Animated how-to videos of an app in Remotion or HyperFrames: short phone clips and a longer video, cartoon-style screens, a mascot and a soundtrack."
         },
         {
           "nome": "oficina-de-design",
@@ -590,10 +591,10 @@
       "publico": false,
       "cor": "#22d3ee",
       "pt": {
-        "tag": "Skill do Claude Code que faz vídeos-manual animados de um app, em Remotion, com telas redesenhadas em traço de desenho animado, mascote e trilha."
+        "tag": "Skill do Claude Code que faz vídeos-manual animados de um app, em Remotion ou HyperFrames, com telas redesenhadas em traço de desenho animado, mascote e trilha."
       },
       "en": {
-        "tag": "A Claude Code skill that makes animated how-to videos of an app in Remotion, with screens redrawn as cartoons, a mascot and a soundtrack."
+        "tag": "A Claude Code skill that makes animated how-to videos of an app in Remotion or HyperFrames, with screens redrawn as cartoons, a mascot and a soundtrack."
       }
     },
     {
@@ -641,20 +642,6 @@
           "link": "https://capiau-curia.vercel.app"
         },
         {
-          "repo": "capiau-micuim",
-          "nome": "capiau-micuim",
-          "publico": true,
-          "pt": "Captura passiva de área de transferência, digitação e prints, com busca, grafo de conexões e chat com memória.",
-          "en": "Passive capture of clipboard, typing and screenshots, with search, a connection graph and chat with memory."
-        },
-        {
-          "repo": "capiau-balai",
-          "nome": "capiau-balai",
-          "publico": true,
-          "pt": "Inventário dos programas instalados na máquina, com busca semântica, grafo e pacotes para reinstalar tudo.",
-          "en": "Inventory of the programs installed on a machine, with semantic search, a graph and packages to reinstall them."
-        },
-        {
           "repo": "facevision-hub",
           "nome": "facevision-hub",
           "publico": true,
@@ -671,6 +658,13 @@
           "link": "https://pesquisa-talho.vercel.app"
         },
         {
+          "repo": "capIAu-play",
+          "nome": "capIAu-play",
+          "publico": true,
+          "pt": "Fork do Jellyfin com interface de streaming no estilo Netflix e um painel de revisão para produtoras, com notas por timecode.",
+          "en": "A Jellyfin fork with a Netflix-style streaming interface and a review panel for production teams, with timecode notes."
+        },
+        {
           "repo": "capiau-portfolio-av",
           "nome": "capiau-portfolio-av",
           "publico": true,
@@ -678,18 +672,26 @@
           "en": "Interactive presentation page for the CapIAu ecosystem."
         },
         {
-          "repo": "capIAu-play",
-          "nome": "capIAu-play",
+          "repo": "capiau-balai",
+          "nome": "capiau-balai",
           "publico": true,
-          "pt": "Ambiente web para testar protótipos e demos.",
-          "en": "A web environment for testing prototypes and demos."
+          "pt": "Inventário dos apps instalados no Windows, com busca semântica, grafo e pacotes exportáveis para reinstalar (winget e choco).",
+          "en": "Inventory of the apps installed on Windows, with semantic search, a graph and exportable packages to reinstall them (winget and choco)."
+        },
+        {
+          "repo": "capiau-micuim",
+          "nome": "capiau-micuim",
+          "publico": true,
+          "pt": "Protótipo de um app que vai guardar o que você copia, digita e captura na tela, com busca, grafo e chat de IA.",
+          "en": "Prototype of an app that will keep what you copy, type and capture on screen, with search, a graph and an AI chat.",
+          "vazio": true
         },
         {
           "repo": "capIAu",
           "nome": "capIAu",
           "publico": false,
-          "pt": "Gestão de produção audiovisual: projetos, demandas e fluxo de trabalho.",
-          "en": "Audiovisual production management: projects, requests and workflow."
+          "pt": "Gestão de produção audiovisual: inventário, equipe, logística e requisições, com um módulo de roteiro assistido por IA.",
+          "en": "Audiovisual production management: inventory, crew, logistics and requests, with an AI-assisted script module."
         },
         {
           "repo": "studiolab",
@@ -699,11 +701,11 @@
           "en": "Collection, kits and audiovisual gear requests, with AI."
         },
         {
-          "repo": "CapIAu-LicitAtiva",
-          "nome": "CapIAu-LicitAtiva",
+          "repo": "ai-doc-editor",
+          "nome": "ai-doc-editor",
           "publico": false,
-          "pt": "Organiza a fase preparatória de compras: necessidades dos setores, preços reais e documentos.",
-          "en": "Organises the groundwork for procurement: departments' needs, real prices and paperwork."
+          "pt": "Pré-edição de vídeos e podcasts com IA: transcrição, sugestão de cortes e de B-rolls, com exportação em EDL e FCPXML.",
+          "en": "AI pre-editing for videos and podcasts: transcription, suggested cuts and B-rolls, exporting EDL and FCPXML."
         },
         {
           "repo": "ghost-editor-ai",
@@ -713,32 +715,25 @@
           "en": "Automated editing: curation, transcription and assembly, exporting to OTIO and Kdenlive."
         },
         {
-          "repo": "ai-doc-editor",
-          "nome": "ai-doc-editor",
+          "repo": "CapIAu-LicitAtiva",
+          "nome": "CapIAu-LicitAtiva",
           "publico": false,
-          "pt": "Editor de vídeo guiado pela transcrição: cortes, marcações e organização por roteiro.",
-          "en": "Transcript-driven video editor: cuts, markers and script-based organisation."
-        },
-        {
-          "repo": "capIAu-streaming",
-          "nome": "capIAu-streaming",
-          "publico": false,
-          "pt": "Automação e controle para streaming e operação ao vivo.",
-          "en": "Automation and control for streaming and live operation."
+          "pt": "Apoia a preparação de licitações: especificação técnica de equipamentos, preços de referência e dossiês em PDF.",
+          "en": "Helps prepare public tenders: equipment technical specs, reference prices and PDF dossiers."
         },
         {
           "repo": "CineAsset-Generator",
           "nome": "CineAsset-Generator",
           "publico": false,
-          "pt": "Gera ícones vetoriais padronizados para o inventário de equipamentos.",
-          "en": "Generates standardised vector icons for the gear inventory."
+          "pt": "Gera com IA ícones vetoriais padronizados de equipamentos de cinema, para o inventário.",
+          "en": "Uses AI to generate standardised vector icons of film gear, for the inventory."
         },
         {
           "repo": "segundo-cerebro-automatico",
           "nome": "segundo-cerebro-automatico",
           "publico": false,
-          "pt": "Segundo cérebro com busca local e extensão do Chrome para capturar contexto.",
-          "en": "A second brain with local search and a Chrome extension to capture context.",
+          "pt": "Registra a navegação e as atividades no Windows, guarda no Obsidian e permite consultar tudo com IA.",
+          "en": "Logs browsing and Windows activity into Obsidian and lets you query all of it with AI.",
           "arquivado": true
         }
       ]
@@ -751,8 +746,8 @@
           "repo": "gerador-de-lista-de-itens",
           "nome": "gerador-de-lista-de-itens",
           "publico": true,
-          "pt": "Do briefing à lista de itens de uma produção, com IA.",
-          "en": "From the brief to a production's item list, with AI.",
+          "pt": "Cria e exporta listas de pedidos de equipamentos e materiais para sets de filmagem, com IA para textos e imagens.",
+          "en": "Creates and exports equipment and material order lists for film sets, with AI for text and images.",
           "link": "https://gerador-de-lista-de-itens.vercel.app",
           "arquivado": true
         },
@@ -768,8 +763,8 @@
           "repo": "contratos",
           "nome": "contratos",
           "publico": false,
-          "pt": "Cadastro e acompanhamento de contratos.",
-          "en": "Contract registry and tracking.",
+          "pt": "Gestão de contratos audiovisuais: modelos por função, montagem com exportação em PDF e análise de cláusulas com IA.",
+          "en": "Audiovisual contract management: role-based templates, a builder with PDF export and AI clause analysis.",
           "arquivado": true
         }
       ]
@@ -782,16 +777,71 @@
           "repo": "turminha-do-bem",
           "nome": "turminha-do-bem",
           "publico": true,
-          "pt": "Podcast infantil sobre o ECA, da Rádio UEG Educativa com o curso de Direito de Iporá.",
-          "en": "A children's podcast about Brazil's child protection law, by Rádio UEG Educativa and the Iporá law course.",
+          "pt": "Podcast infantil sobre o ECA, com chat com os personagens por IA e um quiz. Parceria da Rádio UEG Educativa com o curso de Direito da UEG em Iporá.",
+          "en": "A children's podcast about Brazil's child protection law, with AI chat with the characters and a quiz. By Rádio UEG Educativa and UEG's law course in Iporá.",
           "link": "https://turminha-do-bem.vercel.app"
         },
         {
           "repo": "radio-ueg",
           "nome": "radio-ueg",
           "publico": false,
-          "pt": "O novo app oficial da Rádio UEG Educativa, em construção: PWA e APK, com capa e letra do que está tocando.",
-          "en": "The new official Rádio UEG Educativa app, in progress: PWA and APK, with cover art and lyrics of what's playing."
+          "pt": "O novo app oficial da Rádio UEG Educativa, em construção: app instalável com capa e letra do que está tocando. O APK para Android vem depois.",
+          "en": "The new official Rádio UEG Educativa app, in progress: an installable web app with cover art and lyrics of what is playing. The Android APK comes later."
+        }
+      ]
+    },
+    {
+      "pt": "Feitos para clientes e parceiros",
+      "en": "Made for clients and partners",
+      "itens": [
+        {
+          "repo": "portifolio-alex",
+          "nome": "portifolio-alex",
+          "publico": false,
+          "pt": "Portfólio de Alex Soares Fróes: vídeos com player próprio e uma mesa para organizar o catálogo, feito com o tela mAIs.",
+          "en": "Alex Soares Fróes's portfolio: videos with a custom player and a desk to organise the catalogue, built with tela mAIs."
+        },
+        {
+          "repo": "gtmais-intra",
+          "nome": "gtmais-intra",
+          "publico": false,
+          "pt": "Versão interna do catálogo Goiás Tec +, para professores e gestores da rede, com os 69 títulos feitos pelo CriaLab.",
+          "en": "The internal edition of the Goiás Tec + catalogue, for the network's teachers and managers, with the 69 titles made by CriaLab."
+        },
+        {
+          "repo": "enluarado",
+          "nome": "enluarado",
+          "publico": false,
+          "pt": "Site-jogo e rádio noturna feitos a partir do livro de poemas Enluarado, de Júlio Fisherman.",
+          "en": "A game-like website and a night radio made from Júlio Fisherman's poetry book Enluarado."
+        },
+        {
+          "repo": "goias-tec-hq-africa",
+          "nome": "goias-tec-hq-africa",
+          "publico": false,
+          "pt": "Série de vídeos curtos em HQ animada sobre história africana e afro-brasileira, do CriaLab para o Goiás Tec.",
+          "en": "A series of short animated comic videos on African and Afro-Brazilian history, by CriaLab for Goiás Tec."
+        },
+        {
+          "repo": "iforms-3d",
+          "nome": "iforms-3d",
+          "publico": false,
+          "pt": "Material de demonstração do sistema construtivo iForms: modelos 3D para impressão, maquete que abre e tour 3D por uma casa.",
+          "en": "Demo material for the iForms building system: 3D models for printing, a model that opens up and a 3D house tour."
+        },
+        {
+          "repo": "transmissao-kit-crialab",
+          "nome": "transmissao-kit-crialab",
+          "publico": false,
+          "pt": "A camada do CriaLab e da UEG TV sobre o transmissao-kit: marca, equipe, pastas e a configuração de cada evento.",
+          "en": "The CriaLab and UEG TV layer on top of transmissao-kit: brand, team, folders and each event's setup."
+        },
+        {
+          "repo": "11-cepe-ueg-estudio01-vmix",
+          "nome": "11-cepe-ueg-estudio01-vmix",
+          "publico": false,
+          "pt": "Transmissão do 11º CEPE UEG 2026 no vMix: preset, gráficos, planilha de dados e painel de operação do Estúdio 01.",
+          "en": "The 11th CEPE UEG 2026 broadcast in vMix: preset, graphics, data sheet and the Studio 01 control panel."
         }
       ]
     },
@@ -800,34 +850,41 @@
       "en": "Education and research",
       "itens": [
         {
+          "repo": "bd-filmes-ueg",
+          "nome": "bd-filmes-ueg",
+          "publico": false,
+          "pt": "Busca pesquisadores, laboratórios, equipamentos e pesquisas da UEG a partir do tema de um filme ou roteiro.",
+          "en": "Finds UEG researchers, labs, equipment and research from the theme of a film or script."
+        },
+        {
           "repo": "ies-gestao-orcamentaria",
           "nome": "ies-gestao-orcamentaria",
           "publico": true,
-          "pt": "Capacitação em gestão orçamentária para instituições públicas de ensino, com trilhas, glossário e um RPG.",
-          "en": "Budget management training for public universities, with learning paths, a glossary and an RPG.",
+          "pt": "Capacitação em gestão pública para instituições de ensino superior: trilhas, glossário e um RPG de gestão universitária.",
+          "en": "Public management training for higher-education institutions: learning paths, a glossary and a university management RPG.",
           "link": "https://ies-gestao-orcamentaria.vercel.app"
         },
         {
           "repo": "portfolio-lideranca-mba-ueg",
           "nome": "portfolio-lideranca-mba-ueg",
           "publico": true,
-          "pt": "Portfólio de liderança do MBA na UEG, com mentor de IA e busca.",
-          "en": "Leadership portfolio from the MBA at UEG, with an AI mentor and search.",
+          "pt": "Portfólio de liderança, com tutor de IA e busca.",
+          "en": "A leadership portfolio, with an AI tutor and search.",
           "link": "https://portfolio-lideranca-mba-ueg.vercel.app"
         },
         {
           "repo": "pesquisa-v-deomapping",
           "nome": "pesquisa-v-deomapping",
           "publico": false,
-          "pt": "Luz Mapeada: curso aberto de videomapping (nome provisório).",
-          "en": "Luz Mapeada: an open course on video mapping (working title)."
+          "pt": "Luz Mapeada: curso aberto de videomapping, em 11 aulas (nome provisório).",
+          "en": "Luz Mapeada: an open course on video mapping, in 11 lessons (working title)."
         },
         {
           "repo": "oficina-tcc",
           "nome": "oficina-tcc",
           "publico": false,
-          "pt": "Pesquisa, evidências e escrita acadêmica, com a fonte de cada afirmação.",
-          "en": "Research, evidence and academic writing, with the source of every claim."
+          "pt": "Ferramenta para transformar pesquisa em texto acadêmico, guardando a fonte de cada ideia. Em fase inicial.",
+          "en": "A tool to turn research into academic writing, keeping the source of every idea. Early stage."
         }
       ]
     },
@@ -852,16 +909,25 @@
           "repo": "ponto-real-go",
           "nome": "ponto-real-go",
           "publico": true,
-          "pt": "Registro e gestão de ponto, em Go.",
-          "en": "Time clock and attendance, written in Go.",
+          "pt": "Lê folhas de ponto de servidores públicos com IA, calcula saldos de horas e gera textos para o SEI.",
+          "en": "Reads public servants' timesheets with AI, calculates hour balances and drafts entries for SEI.",
           "link": "https://ponto-real-go.vercel.app"
+        },
+        {
+          "repo": "emei-portal",
+          "nome": "emei-portal",
+          "publico": true,
+          "pt": "Portal para o microempreendedor individual (MEI): guia de abertura, tabela de CNAEs, clientes e financeiro, com dados salvos no navegador.",
+          "en": "A portal for Brazilian sole traders (MEI): a guide to opening one, the CNAE table, clients and finances, saved in the browser.",
+          "link": "https://emei-portal.vercel.app",
+          "arquivado": true
         },
         {
           "repo": "palacio-dos-sonhos",
           "nome": "palacio-dos-sonhos",
           "publico": true,
-          "pt": "Hábitos com XP, níveis e metas, num app que se instala no celular.",
-          "en": "Habits with XP, levels and goals, in an app you can install on your phone.",
+          "pt": "Hábitos com XP e níveis, tarefas no calendário e um palácio que evolui, num app que se instala no celular.",
+          "en": "Habits with XP and levels, calendar tasks and a palace that grows, in an app you can install on your phone.",
           "link": "https://palacio-dos-sonhos.vercel.app"
         },
         {
@@ -875,8 +941,8 @@
           "repo": "calculadora-consignado-servidor-go",
           "nome": "calculadora-consignado-servidor-go",
           "publico": true,
-          "pt": "Custo real, CET e simulações de empréstimo consignado para servidor público.",
-          "en": "Real cost, APR and simulations of payroll loans for public servants.",
+          "pt": "Simulador de empréstimo consignado para servidores de Goiás: parcela, CET, IOF e comparação entre bancos.",
+          "en": "Payroll loan simulator for Goiás state employees: instalment, APR, IOF tax and a comparison between banks.",
           "arquivado": true
         },
         {
@@ -891,17 +957,8 @@
           "repo": "html-to-png",
           "nome": "html-to-png",
           "publico": true,
-          "pt": "Gera PNG a partir de HTML e CSS, para cards e posts.",
-          "en": "Turns HTML and CSS into PNG, for cards and posts.",
-          "arquivado": true
-        },
-        {
-          "repo": "emei-portal",
-          "nome": "emei-portal",
-          "publico": true,
-          "pt": "Portal de uma escola de educação infantil.",
-          "en": "A website for a preschool.",
-          "link": "https://emei-portal.vercel.app",
+          "pt": "Converte HTML e CSS em PNG na largura de celular, fatiando imagens longas e exportando em ZIP.",
+          "en": "Converts HTML and CSS into PNG at phone width, slicing long images and exporting them as a ZIP.",
           "arquivado": true
         }
       ]
