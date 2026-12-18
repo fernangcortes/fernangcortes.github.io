@@ -17,7 +17,7 @@
       'junto.texto': 'Procuro gente para testar estas ferramentas em produção, contribuir com código e apoiar as que mais fazem falta. Se alguma delas resolve um problema seu, ou se você quer ajudar a levá-la mais longe, fale comigo.',
       'junto.email': 'E-mail',
       'nav.outros': 'Mais repositórios', 'outros.titulo': 'Mais repositórios', 'outros.texto': 'Ferramentas menores, estudos e projetos pessoais. Os privados aparecem só com a descrição.', 'outros.privado': 'privado', 'outros.arquivado': 'arquivado', 'outros.vazio': 'código ainda não enviado',
-      'proj.telas': 'Telas', 'proj.skills': 'Skills da coleção', 'skill.pronta': 'no repositório', 'skill.vem': 'em uso, entra em breve',
+      'proj.noar': 'No ar, feitos com ele', 'proj.telas': 'Telas', 'proj.skills': 'Skills da coleção', 'skill.pronta': 'no repositório', 'skill.vem': 'em uso, entra em breve',
       'pe.feito': 'Feito à mão, em Goiás.',
       'card.site': 'site completo', 'card.pagina': 'conheça', 'card.demo': 'abrir a demo', 'card.repo': 'ver no GitHub',
       'card.fechado': 'código ainda fechado', 'atualizado': 'atualizado em', 'estrelas': 'estrelas',
@@ -41,7 +41,7 @@
       'junto.texto': "I'm looking for people to test these tools in real productions, contribute code, and back the ones most needed. If one of them solves a problem of yours, or you'd like to help take it further, get in touch.",
       'junto.email': 'Email',
       'nav.outros': 'More repositories', 'outros.titulo': 'More repositories', 'outros.texto': 'Smaller tools, studies and personal projects. Private ones are listed with their description only.', 'outros.privado': 'private', 'outros.arquivado': 'archived', 'outros.vazio': 'code not pushed yet',
-      'proj.telas': 'Screens', 'proj.skills': 'Skills in the collection', 'skill.pronta': 'in the repository', 'skill.vem': 'in use, coming soon',
+      'proj.noar': 'Live, built with it', 'proj.telas': 'Screens', 'proj.skills': 'Skills in the collection', 'skill.pronta': 'in the repository', 'skill.vem': 'in use, coming soon',
       'pe.feito': 'Handmade in Goiás, Brazil.',
       'card.site': 'full site', 'card.pagina': 'learn more', 'card.demo': 'open the demo', 'card.repo': 'see on GitHub',
       'card.fechado': 'code not open yet', 'atualizado': 'updated', 'estrelas': 'stars',
@@ -135,7 +135,7 @@
     const alvo = $('#outros-lista');
     if (!alvo || !dados.outros) return;
     alvo.innerHTML = dados.outros.map(b => `<section class="bloco"><h3>${esc(b[lang])}</h3><ul>${b.itens.map(i => {
-      const u = i.publico && !i.vazio ? (i.link || gh(i.repo)) : '';
+      const u = i.site || (i.publico && !i.vazio ? (i.link || gh(i.repo)) : '');
       const nome = u ? `<a href="${esc(u)}" rel="noopener">${esc(i.nome)}</a>` : `<span>${esc(i.nome)}</span>`;
       const selos = (i.publico ? '' : `<em>${t('outros.privado')}</em>`) + (i.vazio ? `<em>${t('outros.vazio')}</em>` : '') + (i.arquivado ? `<em>${t('outros.arquivado')}</em>` : '');
       return `<li><div class="titulo">${nome}${selos}</div><p>${esc(i[lang])}</p></li>`;
@@ -173,8 +173,10 @@
         <ul class="recursos">${(x.recursos || []).map(r => `<li>${esc(r)}</li>`).join('')}</ul>
         ${lic ? `<h3 style="margin-top:40px">${t('proj.licenca')}</h3><p class="licenca">${esc(lic)}</p>` : ''}
       </div></section>
+      ${(p.noAr || []).length ? `<section class="band"><div class="wrap"><h2>${t('proj.noar')}</h2>
+        <ul class="noar">${p.noAr.map(n => `<li><a href="${esc(n.url)}" rel="noopener">${esc(n.nome)}</a><span>${esc(n.url.replace(/^https?:\/\//, ''))}</span><p>${esc(n[lang])}</p></li>`).join('')}</ul></div></section>` : ''}
       ${(p.prints || []).length ? `<section class="band"><div class="wrap"><h2>${t('proj.telas')}</h2>
-        <div class="telas">${p.prints.map(im => `<figure><a href="${esc(im.arq)}"><img src="${esc(im.arq)}" alt="${esc(im[lang])}" loading="lazy"></a><figcaption>${esc(im[lang])}</figcaption></figure>`).join('')}</div></div></section>` : ''}
+        <div class="telas">${p.prints.map(im => `<figure><a href="${esc(im.arq)}"><img src="${esc(im.arq)}" alt="${esc(im[lang])}" loading="lazy"></a><figcaption>${esc(im[lang])}${im.url ? ` <a href="${esc(im.url)}" rel="noopener">${esc(im.url.replace(/^https?:\/\//, ''))}</a>` : ''}</figcaption></figure>`).join('')}</div></div></section>` : ''}
       ${outros.length ? `<section class="band"><div class="wrap"><h2>${t('proj.outros')} ${esc(f[lang].nome)}</h2>
         <div class="cards" style="margin-top:20px">${outros.map(card).join('')}</div>
         <p style="margin-top:28px"><a href="/#ferramentas">← ${t('proj.voltar')}</a></p></div></section>` : ''}`;

@@ -397,17 +397,34 @@
         {
           "arq": "/assets/prints/tela-mais-alex.webp",
           "pt": "Portfólio de Alex Soares Fróes, feito com o tela mAIs.",
-          "en": "Alex Soares Fróes's portfolio, built with tela mAIs."
+          "en": "Alex Soares Fróes's portfolio, built with tela mAIs.",
+          "url": "https://portifolio-alex.pages.dev"
         },
         {
           "arq": "/assets/prints/tela-mais-alex-obras.webp",
           "pt": "A grade de trabalhos do mesmo portfólio.",
-          "en": "The work grid of the same portfolio."
+          "en": "The work grid of the same portfolio.",
+          "url": "https://portifolio-alex.pages.dev"
         },
         {
           "arq": "/assets/prints/tela-mais-goias-tec.webp",
           "pt": "Goiás Tec +, catálogo de vídeo feito com o tela mAIs.",
-          "en": "Goiás Tec +, a video catalogue built with tela mAIs."
+          "en": "Goiás Tec +, a video catalogue built with tela mAIs.",
+          "url": "https://goias-tec-mais.pages.dev"
+        }
+      ],
+      "noAr": [
+        {
+          "nome": "Goiás Tec +",
+          "url": "https://goias-tec-mais.pages.dev",
+          "pt": "Catálogo de vídeo sob demanda com os 69 títulos que o CriaLab fez para professores e gestores da rede Goiás Tec.",
+          "en": "A video-on-demand catalogue with the 69 titles CriaLab made for the teachers and managers of the Goiás Tec network."
+        },
+        {
+          "nome": "Alex Soares Fróes",
+          "url": "https://portifolio-alex.pages.dev",
+          "pt": "Portfólio de filmes, montagem e design, com player próprio e uma mesa para organizar o catálogo.",
+          "en": "A portfolio of films, editing and design, with a custom player and a desk to organise the catalogue."
         }
       ]
     },
@@ -420,18 +437,20 @@
       "publico": true,
       "cor": "#4ade80",
       "pt": {
-        "tag": "Catálogo interno de vídeo sob demanda, sem framework, com busca no que é falado nos vídeos. Feito para os 69 títulos do CriaLab para o Goiás Tec."
+        "tag": "Catálogo de vídeo sob demanda, sem framework, com busca no que é falado nos vídeos. Feito para os 69 títulos do CriaLab para o Goiás Tec."
       },
       "en": {
-        "tag": "An internal video-on-demand catalogue, with no framework, that searches what is said inside the videos. Built for CriaLab's 69 titles for Goiás Tec."
+        "tag": "A video-on-demand catalogue, with no framework, that searches what is said inside the videos. Built for CriaLab's 69 titles for Goiás Tec."
       },
       "prints": [
         {
           "arq": "/assets/prints/tela-mais-goias-tec.webp",
           "pt": "A página inicial do catálogo.",
-          "en": "The catalogue home page."
+          "en": "The catalogue home page.",
+          "url": "https://goias-tec-mais.pages.dev"
         }
-      ]
+      ],
+      "demo": "https://goias-tec-mais.pages.dev"
     },
     {
       "slug": "contatos",
@@ -519,7 +538,8 @@
           "pt": "Etiquetas com QR code para os cartões.",
           "en": "QR code labels for the cards."
         }
-      ]
+      ],
+      "demo": "https://acervo-cartoes.vercel.app"
     },
     {
       "slug": "audiovisual-skills",
@@ -669,7 +689,8 @@
           "nome": "capiau-portfolio-av",
           "publico": true,
           "pt": "Página interativa de apresentação do ecossistema CapIAu.",
-          "en": "Interactive presentation page for the CapIAu ecosystem."
+          "en": "Interactive presentation page for the CapIAu ecosystem.",
+          "link": "https://capiau-portfolio-av.vercel.app"
         },
         {
           "repo": "capiau-balai",
@@ -691,7 +712,8 @@
           "nome": "capIAu",
           "publico": false,
           "pt": "Gestão de produção audiovisual: inventário, equipe, logística e requisições, com um módulo de roteiro assistido por IA.",
-          "en": "Audiovisual production management: inventory, crew, logistics and requests, with an AI-assisted script module."
+          "en": "Audiovisual production management: inventory, crew, logistics and requests, with an AI-assisted script module.",
+          "site": "https://cap-i-au.vercel.app"
         },
         {
           "repo": "studiolab",
@@ -719,14 +741,16 @@
           "nome": "CapIAu-LicitAtiva",
           "publico": false,
           "pt": "Apoia a preparação de licitações: especificação técnica de equipamentos, preços de referência e dossiês em PDF.",
-          "en": "Helps prepare public tenders: equipment technical specs, reference prices and PDF dossiers."
+          "en": "Helps prepare public tenders: equipment technical specs, reference prices and PDF dossiers.",
+          "site": "https://capiau-licitativa.vercel.app"
         },
         {
           "repo": "CineAsset-Generator",
           "nome": "CineAsset-Generator",
           "publico": false,
           "pt": "Gera com IA ícones vetoriais padronizados de equipamentos de cinema, para o inventário.",
-          "en": "Uses AI to generate standardised vector icons of film gear, for the inventory."
+          "en": "Uses AI to generate standardised vector icons of film gear, for the inventory.",
+          "site": "https://cine-asset-generator.vercel.app"
         },
         {
           "repo": "segundo-cerebro-automatico",
@@ -799,21 +823,24 @@
           "nome": "portifolio-alex",
           "publico": false,
           "pt": "Portfólio de Alex Soares Fróes: vídeos com player próprio e uma mesa para organizar o catálogo, feito com o tela mAIs.",
-          "en": "Alex Soares Fróes's portfolio: videos with a custom player and a desk to organise the catalogue, built with tela mAIs."
+          "en": "Alex Soares Fróes's portfolio: videos with a custom player and a desk to organise the catalogue, built with tela mAIs.",
+          "site": "https://portifolio-alex.pages.dev"
         },
         {
           "repo": "gtmais-intra",
           "nome": "gtmais-intra",
           "publico": false,
-          "pt": "Versão interna do catálogo Goiás Tec +, para professores e gestores da rede, com os 69 títulos feitos pelo CriaLab.",
-          "en": "The internal edition of the Goiás Tec + catalogue, for the network's teachers and managers, with the 69 titles made by CriaLab."
+          "pt": "Catálogo Goiás Tec + no ar, para professores e gestores da rede, com os 69 títulos feitos pelo CriaLab.",
+          "en": "The live Goiás Tec + catalogue, for the network's teachers and managers, with the 69 titles made by CriaLab.",
+          "site": "https://goias-tec-mais.pages.dev"
         },
         {
           "repo": "enluarado",
           "nome": "enluarado",
           "publico": false,
           "pt": "Site-jogo e rádio noturna feitos a partir do livro de poemas Enluarado, de Júlio Fisherman.",
-          "en": "A game-like website and a night radio made from Júlio Fisherman's poetry book Enluarado."
+          "en": "A game-like website and a night radio made from Júlio Fisherman's poetry book Enluarado.",
+          "site": "https://radio-enluarada.vercel.app"
         },
         {
           "repo": "goias-tec-hq-africa",
@@ -877,7 +904,8 @@
           "nome": "pesquisa-v-deomapping",
           "publico": false,
           "pt": "Luz Mapeada: curso aberto de videomapping, em 11 aulas (nome provisório).",
-          "en": "Luz Mapeada: an open course on video mapping, in 11 lessons (working title)."
+          "en": "Luz Mapeada: an open course on video mapping, in 11 lessons (working title).",
+          "site": "https://pesquisa-v-deomapping.vercel.app"
         },
         {
           "repo": "oficina-tcc",
@@ -943,7 +971,8 @@
           "publico": true,
           "pt": "Simulador de empréstimo consignado para servidores de Goiás: parcela, CET, IOF e comparação entre bancos.",
           "en": "Payroll loan simulator for Goiás state employees: instalment, APR, IOF tax and a comparison between banks.",
-          "arquivado": true
+          "arquivado": true,
+          "link": "https://calculadora-consignado-servidor-go.vercel.app"
         },
         {
           "repo": "teste-dominancia-cerebral",
@@ -951,7 +980,8 @@
           "publico": true,
           "pt": "Teste de perfil Whole Brain, de Herrmann, com gráfico de radar e PDF.",
           "en": "Herrmann Whole Brain profile test, with a radar chart and PDF.",
-          "arquivado": true
+          "arquivado": true,
+          "link": "https://teste-dominancia-cerebral.vercel.app"
         },
         {
           "repo": "html-to-png",

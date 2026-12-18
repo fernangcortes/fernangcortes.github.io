@@ -142,3 +142,11 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .outros .titulo span { color: var(--mute); }
 .outros em { font-style: normal; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; }
 .outros p { margin: 4px 0 0; font-size: 14px; color: var(--mute); }
+
+/* sites no ar feitos com o projeto */
+.noar { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.noar li { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+.noar a { font-weight: 600; color: var(--cor); }
+.noar span { display: block; font-family: ui-monospace, monospace; font-size: 12px; opacity: .65; margin-top: 2px; }
+.noar p { margin: 8px 0 0; font-size: 14px; }
+.telas figcaption a { color: var(--cor); }
