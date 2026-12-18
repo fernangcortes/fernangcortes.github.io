@@ -26,6 +26,12 @@
       'proj.semlicenca': 'O repositório ainda não declara licença.',
       'proj.privado': 'O código deste projeto ainda não está aberto. Se você quer acompanhar ou testar, fale comigo.',
       'proj.outros': 'Mais em', 'proj.voltar': 'Todas as ferramentas', 'proj.nao': 'Projeto não encontrado.',
+      'est.rotulo': 'Estúdio: cada objeto é uma ferramenta. Clique para acender.',
+      'est.arraste': 'Arraste para os lados para ver o estúdio inteiro.',
+      'est.inicio.t': 'Este é o estúdio.', 'est.inicio.p': 'Cada coisa aqui dentro é uma ferramenta que eu fiz. Clique nos pontos para acender, ou siga o tour.',
+      'est.completo.t': 'Você achou todas.', 'est.completo.p': 'Se alguma delas resolve um problema seu, ou se você quer ajudar a levá-la mais longe, vamos conversar.', 'est.completo.b': 'Construir junto',
+      'est.conta': '{n} de {t} encontradas', 'est.comecar': 'Começar o tour', 'est.proxima': 'Próxima', 'est.todas': 'Acender tudo', 'est.zera': 'Recomeçar',
+      'est.noar': 'NO AR', 'est.lousa.t': 'CARDÁPIO', 'est.lousa.1': 'grátis', 'est.lousa.2': 'em conta', 'est.lousa.3': 'meio', 'est.lousa.4': 'de ponta',
       'idioma': 'English'
     },
     en: {
@@ -50,6 +56,12 @@
       'proj.semlicenca': 'The repository does not declare a licence yet.',
       'proj.privado': "This project's code is not open yet. If you'd like to follow it or test it, get in touch.",
       'proj.outros': 'More in', 'proj.voltar': 'All tools', 'proj.nao': 'Project not found.',
+      'est.rotulo': 'Studio: every object is a tool. Click to light it up.',
+      'est.arraste': 'Drag sideways to see the whole studio.',
+      'est.inicio.t': 'This is the studio.', 'est.inicio.p': 'Everything in here is a tool I built. Click the dots to light them up, or take the tour.',
+      'est.completo.t': 'You found them all.', 'est.completo.p': "If one of them solves a problem of yours, or you'd like to help take it further, let's talk.", 'est.completo.b': 'Build together',
+      'est.conta': '{n} of {t} found', 'est.comecar': 'Start the tour', 'est.proxima': 'Next', 'est.todas': 'Light them all', 'est.zera': 'Start over',
+      'est.noar': 'ON AIR', 'est.lousa.t': 'MENU', 'est.lousa.1': 'free', 'est.lousa.2': 'cheap', 'est.lousa.3': 'mid', 'est.lousa.4': 'top',
       'idioma': 'Português'
     }
   };
@@ -117,12 +129,8 @@
 
   function inicio() {
     const P = dados.projetos;
-    // timeline da abertura: uma pista por frente, um clipe por projeto
-    const peso = { site: 3, pagina: 2, card: 1 };
-    $('#ilha').innerHTML = `<div class="regua"><span>00:00</span><span>00:30</span><span>01:00</span><span>01:30</span></div>` +
-      dados.frentes.map(f => `<div class="pista"><span>${esc(f[lang].nome)}</span><div class="clipes">${P.filter(p => p.frente === f.id)
-        .map(p => `<a class="clipe" style="--cor:${p.cor};--peso:${peso[p.nivel]}" href="#${esc(p.slug)}" title="${esc(p.nome)}">${esc(p.nome)}</a>`).join('')}</div></div>`).join('') +
-      `<div class="cabeca" aria-hidden="true"></div>`;
+    // estúdio da abertura (assets/estudio.js): cada objeto é uma ferramenta
+    if (window.Estudio) window.Estudio.desenhar($('#estudio'), { dados, lang, t, esc, url, gh });
     $('#frentes').innerHTML = dados.frentes.map(f => {
       const ps = P.filter(p => p.frente === f.id);
       return `<section class="frente" id="f-${f.id}"><header><h3>${esc(f[lang].nome)}</h3><p>${esc(f[lang].intro)}</p></header>
