@@ -5,18 +5,18 @@
   const USUARIO = 'fernangcortes';
   const T = {
     pt: {
-      'nav.ferramentas': 'Ferramentas', 'nav.filmes': 'Filmes', 'nav.sobre': 'Sobre', 'nav.junto': 'Construir junto',
+      'nav.ferramentas': 'Ferramentas', 'nav.sobre': 'Sobre', 'nav.junto': 'Construir junto',
       'abre.titulo': 'Sou cineasta. Faço os filmes e as ferramentas para fazê-los.',
       'abre.lead': 'Cada ferramenta aqui nasceu de um problema de set, de ilha de edição ou de acervo. O código está no GitHub: use, teste e me conte o que faltou.',
       'abre.ver': 'Ver as ferramentas', 'abre.junto': 'Construir junto',
       'ferr.titulo': 'Ferramentas',
-      'filmes.titulo': 'Filmes', 'filmes.texto': 'Os filmes e vídeos entram aqui em breve.',
       'sobre.titulo': 'Sobre',
       'sobre.texto': 'Fernando G. Côrtes é cineasta e técnico de audiovisual no CriaLab, o laboratório de audiovisual da UEG, em Goiás. Constrói, com ajuda de IA, as ferramentas que usa no trabalho, e publica o que pode servir a outras equipes.',
       'sobre.cv': 'Currículo completo',
       'junto.titulo': 'Construir junto',
       'junto.texto': 'Procuro gente para testar estas ferramentas em produção, contribuir com código e apoiar as que mais fazem falta. Se alguma delas resolve um problema seu, ou se você quer ajudar a levá-la mais longe, fale comigo.',
       'junto.email': 'E-mail',
+      'nav.outros': 'Mais repositórios', 'outros.titulo': 'Mais repositórios', 'outros.texto': 'Ferramentas menores, estudos e projetos pessoais. Os privados aparecem só com a descrição.', 'outros.privado': 'privado', 'outros.arquivado': 'arquivado',
       'proj.telas': 'Telas', 'proj.skills': 'Skills da coleção', 'skill.pronta': 'no repositório', 'skill.vem': 'em uso, entra em breve',
       'pe.feito': 'Feito à mão, em Goiás.',
       'card.site': 'site completo', 'card.pagina': 'conheça', 'card.demo': 'abrir a demo', 'card.repo': 'ver no GitHub',
@@ -29,18 +29,18 @@
       'idioma': 'English'
     },
     en: {
-      'nav.ferramentas': 'Tools', 'nav.filmes': 'Films', 'nav.sobre': 'About', 'nav.junto': 'Build together',
+      'nav.ferramentas': 'Tools', 'nav.sobre': 'About', 'nav.junto': 'Build together',
       'abre.titulo': "I'm a filmmaker. I make the films, and the tools to make them.",
       'abre.lead': 'Every tool here started as a problem on set, in the edit suite or in the archive. The code is on GitHub: use it, test it, and tell me what was missing.',
       'abre.ver': 'See the tools', 'abre.junto': 'Build together',
       'ferr.titulo': 'Tools',
-      'filmes.titulo': 'Films', 'filmes.texto': 'Films and videos are coming to this page soon.',
       'sobre.titulo': 'About',
       'sobre.texto': 'Fernando G. Côrtes is a filmmaker and audiovisual technician at CriaLab, the audiovisual lab of UEG, the state university of Goiás, Brazil. With the help of AI he builds the tools he uses at work, and publishes the ones that can serve other crews.',
       'sobre.cv': 'Full CV',
       'junto.titulo': 'Build together',
       'junto.texto': "I'm looking for people to test these tools in real productions, contribute code, and back the ones most needed. If one of them solves a problem of yours, or you'd like to help take it further, get in touch.",
       'junto.email': 'Email',
+      'nav.outros': 'More repositories', 'outros.titulo': 'More repositories', 'outros.texto': 'Smaller tools, studies and personal projects. Private ones are listed with their description only.', 'outros.privado': 'private', 'outros.arquivado': 'archived',
       'proj.telas': 'Screens', 'proj.skills': 'Skills in the collection', 'skill.pronta': 'in the repository', 'skill.vem': 'in use, coming soon',
       'pe.feito': 'Handmade in Goiás, Brazil.',
       'card.site': 'full site', 'card.pagina': 'learn more', 'card.demo': 'open the demo', 'card.repo': 'see on GitHub',
@@ -130,6 +130,18 @@
     }).join('');
   }
 
+  // lista compacta, por blocos, dos repositórios que não estão na vitrine
+  function outros() {
+    const alvo = $('#outros-lista');
+    if (!alvo || !dados.outros) return;
+    alvo.innerHTML = dados.outros.map(b => `<section class="bloco"><h3>${esc(b[lang])}</h3><ul>${b.itens.map(i => {
+      const u = i.publico ? (i.link || gh(i.repo)) : '';
+      const nome = u ? `<a href="${esc(u)}" rel="noopener">${esc(i.nome)}</a>` : `<span>${esc(i.nome)}</span>`;
+      const selos = (i.publico ? '' : `<em>${t('outros.privado')}</em>`) + (i.arquivado ? `<em>${t('outros.arquivado')}</em>` : '');
+      return `<li><div class="titulo">${nome}${selos}</div><p>${esc(i[lang])}</p></li>`;
+    }).join('')}</ul></section>`).join('');
+  }
+
   function projeto(slug) {
     const p = dados.projetos.find(x => x.slug === slug);
     const alvo = $('#projeto');
@@ -172,7 +184,7 @@
     traduzir();
     const slug = document.body.dataset.projeto;
     if (!dados) return;
-    if (slug) projeto(slug); else inicio();
+    if (slug) projeto(slug); else { inicio(); outros(); }
   }
 
   document.addEventListener('DOMContentLoaded', async () => {

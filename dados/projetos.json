@@ -626,5 +626,285 @@
         "tag": "A catalogue of AI models by price band, reviewed every 30 days, and skills to pick the right model for each task in a program."
       }
     }
+  ],
+  "outros": [
+    {
+      "pt": "Mais do CapIAu",
+      "en": "More CapIAu",
+      "itens": [
+        {
+          "repo": "CapIAu-CurIA",
+          "nome": "CapIAu-CurIA",
+          "publico": true,
+          "pt": "Fichas técnicas, preços e compatibilidade de equipamentos de vídeo e cinema, consultando várias IAs.",
+          "en": "Specs, prices and compatibility of film and video gear, querying several AIs.",
+          "link": "https://capiau-curia.vercel.app"
+        },
+        {
+          "repo": "capiau-micuim",
+          "nome": "capiau-micuim",
+          "publico": true,
+          "pt": "Captura passiva de área de transferência, digitação e prints, com busca, grafo de conexões e chat com memória.",
+          "en": "Passive capture of clipboard, typing and screenshots, with search, a connection graph and chat with memory."
+        },
+        {
+          "repo": "capiau-balai",
+          "nome": "capiau-balai",
+          "publico": true,
+          "pt": "Inventário dos programas instalados na máquina, com busca semântica, grafo e pacotes para reinstalar tudo.",
+          "en": "Inventory of the programs installed on a machine, with semantic search, a graph and packages to reinstall them."
+        },
+        {
+          "repo": "facevision-hub",
+          "nome": "facevision-hub",
+          "publico": true,
+          "pt": "Guia de APIs de reconhecimento facial, com um pipeline em cascata pensado para o Talho.",
+          "en": "A guide to face recognition APIs, with a cascade pipeline designed for Talho.",
+          "link": "https://facevision-hub.vercel.app"
+        },
+        {
+          "repo": "pesquisa-talho",
+          "nome": "pesquisa-talho",
+          "publico": true,
+          "pt": "Portal de pesquisa sobre automação do corte bruto na pós-produção.",
+          "en": "Research portal on automating the rough cut in post-production.",
+          "link": "https://pesquisa-talho.vercel.app"
+        },
+        {
+          "repo": "capiau-portfolio-av",
+          "nome": "capiau-portfolio-av",
+          "publico": true,
+          "pt": "Página interativa de apresentação do ecossistema CapIAu.",
+          "en": "Interactive presentation page for the CapIAu ecosystem."
+        },
+        {
+          "repo": "capIAu-play",
+          "nome": "capIAu-play",
+          "publico": true,
+          "pt": "Ambiente web para testar protótipos e demos.",
+          "en": "A web environment for testing prototypes and demos."
+        },
+        {
+          "repo": "capIAu",
+          "nome": "capIAu",
+          "publico": false,
+          "pt": "Gestão de produção audiovisual: projetos, demandas e fluxo de trabalho.",
+          "en": "Audiovisual production management: projects, requests and workflow."
+        },
+        {
+          "repo": "studiolab",
+          "nome": "studiolab",
+          "publico": false,
+          "pt": "Acervo, kits e requisição de equipamento audiovisual, com IA.",
+          "en": "Collection, kits and audiovisual gear requests, with AI."
+        },
+        {
+          "repo": "CapIAu-LicitAtiva",
+          "nome": "CapIAu-LicitAtiva",
+          "publico": false,
+          "pt": "Organiza a fase preparatória de compras: necessidades dos setores, preços reais e documentos.",
+          "en": "Organises the groundwork for procurement: departments' needs, real prices and paperwork."
+        },
+        {
+          "repo": "ghost-editor-ai",
+          "nome": "ghost-editor-ai",
+          "publico": false,
+          "pt": "Edição automatizada: curadoria, transcrição e montagem, com exportação para OTIO e Kdenlive.",
+          "en": "Automated editing: curation, transcription and assembly, exporting to OTIO and Kdenlive."
+        },
+        {
+          "repo": "ai-doc-editor",
+          "nome": "ai-doc-editor",
+          "publico": false,
+          "pt": "Editor de vídeo guiado pela transcrição: cortes, marcações e organização por roteiro.",
+          "en": "Transcript-driven video editor: cuts, markers and script-based organisation."
+        },
+        {
+          "repo": "capIAu-streaming",
+          "nome": "capIAu-streaming",
+          "publico": false,
+          "pt": "Automação e controle para streaming e operação ao vivo.",
+          "en": "Automation and control for streaming and live operation."
+        },
+        {
+          "repo": "CineAsset-Generator",
+          "nome": "CineAsset-Generator",
+          "publico": false,
+          "pt": "Gera ícones vetoriais padronizados para o inventário de equipamentos.",
+          "en": "Generates standardised vector icons for the gear inventory."
+        },
+        {
+          "repo": "segundo-cerebro-automatico",
+          "nome": "segundo-cerebro-automatico",
+          "publico": false,
+          "pt": "Segundo cérebro com busca local e extensão do Chrome para capturar contexto.",
+          "en": "A second brain with local search and a Chrome extension to capture context.",
+          "arquivado": true
+        }
+      ]
+    },
+    {
+      "pt": "Produção e gestão",
+      "en": "Production and management",
+      "itens": [
+        {
+          "repo": "gerador-de-lista-de-itens",
+          "nome": "gerador-de-lista-de-itens",
+          "publico": true,
+          "pt": "Do briefing à lista de itens de uma produção, com IA.",
+          "en": "From the brief to a production's item list, with AI.",
+          "link": "https://gerador-de-lista-de-itens.vercel.app",
+          "arquivado": true
+        },
+        {
+          "repo": "crialab-inventario-2026",
+          "nome": "crialab-inventario-2026",
+          "publico": true,
+          "pt": "Ferramentas e roteiro do inventário patrimonial 2026 do CriaLab e da Radioteledifusão UEG.",
+          "en": "Tools and guide for the 2026 asset inventory of CriaLab and UEG's broadcasting unit.",
+          "link": "https://2026-virid-five.vercel.app"
+        },
+        {
+          "repo": "contratos",
+          "nome": "contratos",
+          "publico": false,
+          "pt": "Cadastro e acompanhamento de contratos.",
+          "en": "Contract registry and tracking.",
+          "arquivado": true
+        }
+      ]
+    },
+    {
+      "pt": "Rádio UEG",
+      "en": "Rádio UEG",
+      "itens": [
+        {
+          "repo": "turminha-do-bem",
+          "nome": "turminha-do-bem",
+          "publico": true,
+          "pt": "Podcast infantil sobre o ECA, da Rádio UEG Educativa com o curso de Direito de Iporá.",
+          "en": "A children's podcast about Brazil's child protection law, by Rádio UEG Educativa and the Iporá law course.",
+          "link": "https://turminha-do-bem.vercel.app"
+        },
+        {
+          "repo": "radio-ueg",
+          "nome": "radio-ueg",
+          "publico": false,
+          "pt": "O novo app oficial da Rádio UEG Educativa, em construção: PWA e APK, com capa e letra do que está tocando.",
+          "en": "The new official Rádio UEG Educativa app, in progress: PWA and APK, with cover art and lyrics of what's playing."
+        }
+      ]
+    },
+    {
+      "pt": "Educação e pesquisa",
+      "en": "Education and research",
+      "itens": [
+        {
+          "repo": "ies-gestao-orcamentaria",
+          "nome": "ies-gestao-orcamentaria",
+          "publico": true,
+          "pt": "Capacitação em gestão orçamentária para instituições públicas de ensino, com trilhas, glossário e um RPG.",
+          "en": "Budget management training for public universities, with learning paths, a glossary and an RPG.",
+          "link": "https://ies-gestao-orcamentaria.vercel.app"
+        },
+        {
+          "repo": "portfolio-lideranca-mba-ueg",
+          "nome": "portfolio-lideranca-mba-ueg",
+          "publico": true,
+          "pt": "Portfólio de liderança do MBA na UEG, com mentor de IA e busca.",
+          "en": "Leadership portfolio from the MBA at UEG, with an AI mentor and search.",
+          "link": "https://portfolio-lideranca-mba-ueg.vercel.app"
+        },
+        {
+          "repo": "pesquisa-v-deomapping",
+          "nome": "pesquisa-v-deomapping",
+          "publico": false,
+          "pt": "Luz Mapeada: curso aberto de videomapping (nome provisório).",
+          "en": "Luz Mapeada: an open course on video mapping (working title)."
+        },
+        {
+          "repo": "oficina-tcc",
+          "nome": "oficina-tcc",
+          "publico": false,
+          "pt": "Pesquisa, evidências e escrita acadêmica, com a fonte de cada afirmação.",
+          "en": "Research, evidence and academic writing, with the source of every claim."
+        }
+      ]
+    },
+    {
+      "pt": "Para agentes de IA",
+      "en": "For AI agents",
+      "itens": [
+        {
+          "repo": "humanizar-texto",
+          "nome": "humanizar-texto",
+          "publico": false,
+          "pt": "Skill que reescreve textos com a voz do autor, com segunda leitura por outra IA e revisão humana.",
+          "en": "A skill that rewrites text in the author's own voice, with a second read by another AI and human review."
+        }
+      ]
+    },
+    {
+      "pt": "Pessoais e experimentos",
+      "en": "Personal and experiments",
+      "itens": [
+        {
+          "repo": "ponto-real-go",
+          "nome": "ponto-real-go",
+          "publico": true,
+          "pt": "Registro e gestão de ponto, em Go.",
+          "en": "Time clock and attendance, written in Go.",
+          "link": "https://ponto-real-go.vercel.app"
+        },
+        {
+          "repo": "palacio-dos-sonhos",
+          "nome": "palacio-dos-sonhos",
+          "publico": true,
+          "pt": "Hábitos com XP, níveis e metas, num app que se instala no celular.",
+          "en": "Habits with XP, levels and goals, in an app you can install on your phone.",
+          "link": "https://palacio-dos-sonhos.vercel.app"
+        },
+        {
+          "repo": "fgc2-desapego",
+          "nome": "fgc2-desapego",
+          "publico": true,
+          "pt": "Catálogo para precificar com IA e vender ou alugar itens usados.",
+          "en": "A catalogue to price used items with AI and sell or rent them."
+        },
+        {
+          "repo": "calculadora-consignado-servidor-go",
+          "nome": "calculadora-consignado-servidor-go",
+          "publico": true,
+          "pt": "Custo real, CET e simulações de empréstimo consignado para servidor público.",
+          "en": "Real cost, APR and simulations of payroll loans for public servants.",
+          "arquivado": true
+        },
+        {
+          "repo": "teste-dominancia-cerebral",
+          "nome": "teste-dominancia-cerebral",
+          "publico": true,
+          "pt": "Teste de perfil Whole Brain, de Herrmann, com gráfico de radar e PDF.",
+          "en": "Herrmann Whole Brain profile test, with a radar chart and PDF.",
+          "arquivado": true
+        },
+        {
+          "repo": "html-to-png",
+          "nome": "html-to-png",
+          "publico": true,
+          "pt": "Gera PNG a partir de HTML e CSS, para cards e posts.",
+          "en": "Turns HTML and CSS into PNG, for cards and posts.",
+          "arquivado": true
+        },
+        {
+          "repo": "emei-portal",
+          "nome": "emei-portal",
+          "publico": true,
+          "pt": "Portal de uma escola de educação infantil.",
+          "en": "A website for a preschool.",
+          "link": "https://emei-portal.vercel.app",
+          "arquivado": true
+        }
+      ]
+    }
   ]
 }

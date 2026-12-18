@@ -92,9 +92,6 @@ a.card:hover { border-color: var(--cor); transform: translateY(-2px); }
 .card.grande p { font-size: 16px; }
 .card.pagina h3 { color: var(--cor); }
 
-/* reservado */
-.reserva { border: 1px dashed var(--line); border-radius: 12px; padding: 32px; color: var(--mute); }
-.reserva h2 { color: var(--ink); margin-bottom: 10px; }
 
 /* sobre e junto */
 .dupla { display: grid; gap: 40px; grid-template-columns: minmax(0, 1fr); }
@@ -133,3 +130,15 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .skills .selo { justify-self: start; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); }
 .skills li.pronta .selo { color: var(--cor); }
 .skills p { grid-column: 1 / -1; margin: 0; color: var(--mute); }
+
+/* mais repositórios: lista compacta por blocos */
+.outros { columns: 3 300px; column-gap: 40px; margin-top: 28px; }
+.outros .bloco { break-inside: avoid; margin-bottom: 32px; }
+.outros h3 { font-size: 20px; padding-bottom: 8px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+.outros ul { list-style: none; padding: 0; margin: 0; }
+.outros li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.outros .titulo { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.outros .titulo a, .outros .titulo span { font: 600 15px ui-monospace, Consolas, monospace; color: var(--ink); }
+.outros .titulo span { color: var(--mute); }
+.outros em { font-style: normal; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; }
+.outros p { margin: 4px 0 0; font-size: 14px; color: var(--mute); }
