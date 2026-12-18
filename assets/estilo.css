@@ -1,0 +1,133 @@
+/* Vitrine fernangcortes.github.io — um visual só para tudo.
+   Fundo de asfalto, tinta clara; a cor de cada projeto aparece só no que é dele. */
+:root {
+  color-scheme: dark;
+  --bg: #111214;
+  --bg2: #18191c;
+  --bg3: #202125;
+  --ink: #ecebe7;
+  --mute: #9c9ea4;
+  --line: #2c2e33;
+  --cor: #ecebe7; /* trocada pela cor do projeto em cada card e página */
+  --display: "Barlow Semi Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --max: 1200px;
+  --gut: max(5vw, 16px);
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 80px; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--body); overflow-x: clip; }
+img { max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.05; margin: 0; }
+h1 { font-size: clamp(38px, 5.4vw, 68px); max-width: 16ch; }
+h2 { font-size: clamp(30px, 3.4vw, 44px); }
+h3 { font-size: 24px; }
+p { margin: 0 0 14px; max-width: 64ch; }
+:focus-visible { outline: 3px solid var(--cor); outline-offset: 3px; border-radius: 4px; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding-inline: var(--gut); }
+.band { padding-block: clamp(48px, 7vw, 96px); }
+.band + .band { border-top: 1px solid var(--line); }
+
+/* faixa de asfalto */
+.faixa { height: 6px; width: min(520px, 70%); margin: 22px 0 26px;
+  background: repeating-linear-gradient(90deg, var(--cor) 0 48px, transparent 48px 78px); }
+
+/* topo */
+.topo { position: sticky; top: 0; z-index: 5; background: rgba(17, 18, 20, .92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.marca { font: 700 21px var(--display); text-decoration: none; }
+.topo nav { display: flex; gap: 6px 20px; flex-wrap: wrap; align-items: center; font-size: 15px; }
+.topo nav a { text-decoration: none; color: var(--mute); padding: 10px 0; }
+.topo nav a:hover { color: var(--ink); }
+.idioma { font: 600 14px var(--body); color: var(--ink); background: var(--bg3); border: 1px solid var(--line); border-radius: 6px; min-height: 40px; padding: 6px 12px; cursor: pointer; }
+
+/* abertura */
+.abre { display: grid; gap: 40px; grid-template-columns: minmax(0, 1fr); align-items: center; }
+@media (min-width: 980px) { .abre { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); } }
+.lead { font-size: clamp(17px, 1.4vw, 20px); color: var(--mute); max-width: 52ch; }
+.botoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.btn { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 20px; border-radius: 8px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); background: var(--bg2); }
+.btn:hover { border-color: var(--mute); }
+.btn.forte { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.btn.cor { background: var(--cor); color: #111214; border-color: var(--cor); }
+
+/* a timeline da abertura: cada clipe é um projeto */
+.ilha { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 16px 16px 12px; position: relative; overflow: hidden; }
+.regua { display: flex; justify-content: space-between; font: 500 13px var(--body); color: var(--mute); padding: 0 0 8px 128px; }
+.pista { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 8px; align-items: center; margin-bottom: 6px; }
+.pista > span { font: 600 13px var(--body); color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.clipes { display: flex; gap: 3px; height: 42px; }
+.clipe { flex: var(--peso, 1) 1 0; background: color-mix(in srgb, var(--cor) 22%, var(--bg3)); border-left: 3px solid var(--cor); border-radius: 4px; text-decoration: none; display: flex; align-items: center; padding: 0 8px; font: 600 13px var(--body); color: var(--cor); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: background .2s; }
+.clipe:hover { background: color-mix(in srgb, var(--cor) 38%, var(--bg3)); }
+.cabeca { position: absolute; top: 10px; bottom: 10px; left: 62%; width: 2px; background: var(--ink); pointer-events: none; }
+.cabeca::before { content: ""; position: absolute; top: -2px; left: -6px; border: 7px solid transparent; border-top: 9px solid var(--ink); }
+@media (max-width: 560px) { .pista { grid-template-columns: 64px minmax(0, 1fr); } .regua { padding-left: 72px; } .clipe { font-size: 0; padding: 0; } }
+
+/* frentes e cards */
+.frente { margin-top: 56px; }
+.frente:first-of-type { margin-top: 28px; }
+.frente header { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; margin-bottom: 18px; }
+.frente header p { color: var(--mute); margin: 0; }
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
+.card { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 0; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; transition: border-color .2s, transform .2s; }
+.card .corpo { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.card .capa { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; background: var(--bg3, #202125); border-bottom: 1px solid var(--line); }
+a.card:hover { border-color: var(--cor); transform: translateY(-2px); }
+.card .nome { display: flex; align-items: center; gap: 10px; }
+.card .nome i { width: 12px; height: 12px; border-radius: 3px; background: var(--cor); flex: none; }
+.card h3 { font-size: 23px; }
+.card p { color: var(--mute); font-size: 15px; margin: 0; }
+.card .pe { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--mute); padding-top: 6px; }
+.card .pe b { color: var(--cor); font-weight: 600; }
+.card.grande { grid-column: 1 / -1; }
+.card.grande .corpo { padding: 28px; }
+@media (min-width: 900px) { .card.grande:has(.capa) { display: grid; grid-template-columns: 1.1fr 1fr; } .card.grande .capa { height: 100%; aspect-ratio: auto; object-position: left center; border-bottom: 0; border-right: 1px solid var(--line); } }
+@media (min-width: 760px) { .card.grande { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 10px 36px; align-items: end; } .card.grande .pe { grid-column: 2; grid-row: 1 / 3; align-self: end; } }
+.card.grande h3 { font-size: clamp(30px, 3.4vw, 42px); color: var(--cor); }
+.card.grande p { font-size: 16px; }
+.card.pagina h3 { color: var(--cor); }
+
+/* reservado */
+.reserva { border: 1px dashed var(--line); border-radius: 12px; padding: 32px; color: var(--mute); }
+.reserva h2 { color: var(--ink); margin-bottom: 10px; }
+
+/* sobre e junto */
+.dupla { display: grid; gap: 40px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .dupla { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.dupla h2 { margin-bottom: 16px; }
+.contatos { list-style: none; margin-top: 22px; display: grid; gap: 12px; padding: 0; }
+.contatos li { display: grid; grid-template-columns: 96px 1fr; gap: 12px; align-items: baseline; }
+.contatos span { color: var(--mute); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; }
+.contatos a { font: 600 18px var(--body); overflow-wrap: anywhere; }
+
+/* página de projeto */
+.proj-topo { border-bottom: 1px solid var(--line); background: linear-gradient(180deg, color-mix(in srgb, var(--cor) 12%, var(--bg)) 0%, var(--bg) 100%); }
+.proj-topo h1 { max-width: 24ch; font-size: clamp(34px, 4.6vw, 58px); }
+.proj-nome { font: 700 18px var(--display); color: var(--cor); display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.proj-nome i { width: 14px; height: 14px; border-radius: 3px; background: var(--cor); }
+.estado { display: inline-block; margin-top: 6px; padding: 8px 14px; border-radius: 8px; background: var(--bg3); color: var(--ink); font-size: 15px; border-left: 3px solid var(--cor); }
+.meta { margin-top: 18px; color: var(--mute); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.recursos { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.recursos li { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; position: relative; padding-left: 44px; }
+.recursos li::before { content: ""; position: absolute; left: 20px; top: 26px; width: 10px; height: 10px; border-radius: 2px; background: var(--cor); }
+.licenca { color: var(--mute); max-width: 70ch; }
+
+footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--mute); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
+.aviso { color: var(--mute); padding: 40px 0; }
+
+/* telas e skills nas páginas de projeto */
+.telas { display: grid; gap: 22px; margin-top: 22px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+.telas figure { margin: 0; }
+.telas img { display: block; width: 100%; max-height: 560px; object-fit: contain; background: var(--bg2); border: 1px solid var(--line); border-radius: 10px; }
+.telas figcaption { color: var(--mute); font-size: 14px; margin-top: 8px; }
+.skills { list-style: none; padding: 0; margin-top: 22px; display: grid; gap: 12px; }
+.skills li { border: 1px solid var(--line); border-left: 4px solid var(--line); border-radius: 10px; padding: 16px 18px; background: var(--bg2); display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; align-items: baseline; }
+.skills li.pronta { border-left-color: var(--cor); }
+.skills code { font: 600 16px ui-monospace, Consolas, monospace; color: var(--ink); }
+.skills .selo { justify-self: start; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); }
+.skills li.pronta .selo { color: var(--cor); }
+.skills p { grid-column: 1 / -1; margin: 0; color: var(--mute); }

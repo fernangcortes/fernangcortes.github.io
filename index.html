@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernando G. Côrtes — cinema e ferramentas</title>
+<meta name="description" content="Cineasta que constrói as próprias ferramentas de audiovisual: decupagem com IA, intercom para o set, teleprompter, controle de transmissão, streaming e mais. Código no GitHub.">
+<meta name="theme-color" content="#111214">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="/">Fernando G. Côrtes</a>
+    <nav>
+      <a href="#ferramentas" data-t="nav.ferramentas">Ferramentas</a>
+      <a href="#filmes" data-t="nav.filmes">Filmes</a>
+      <a href="#sobre" data-t="nav.sobre">Sobre</a>
+      <a href="#junto" data-t="nav.junto">Construir junto</a>
+      <button class="idioma" id="idioma" type="button">English</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="band">
+    <div class="wrap abre">
+      <div>
+        <h1 data-t="abre.titulo">Sou cineasta. Faço os filmes e as ferramentas para fazê-los.</h1>
+        <div class="faixa" aria-hidden="true"></div>
+        <p class="lead" data-t="abre.lead">Cada ferramenta aqui nasceu de um problema de set, de ilha de edição ou de acervo. O código está no GitHub: use, teste e me conte o que faltou.</p>
+        <div class="botoes">
+          <a class="btn forte" href="#ferramentas" data-t="abre.ver">Ver as ferramentas</a>
+          <a class="btn" href="#junto" data-t="abre.junto">Construir junto</a>
+        </div>
+      </div>
+      <div class="ilha" id="ilha" aria-label="Linha do tempo dos projetos"></div>
+    </div>
+  </section>
+
+  <section class="band" id="ferramentas">
+    <div class="wrap">
+      <h2 data-t="ferr.titulo">Ferramentas</h2>
+      <div id="frentes"></div>
+    </div>
+  </section>
+
+  <section class="band" id="filmes">
+    <div class="wrap">
+      <div class="reserva">
+        <h2 data-t="filmes.titulo">Filmes</h2>
+        <p data-t="filmes.texto">Os filmes e vídeos entram aqui em breve.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap dupla">
+      <div id="sobre">
+        <h2 data-t="sobre.titulo">Sobre</h2>
+        <p data-t="sobre.texto">Fernando G. Côrtes é cineasta e técnico de audiovisual no CriaLab, o laboratório de audiovisual da UEG, em Goiás. Constrói, com ajuda de IA, as ferramentas que usa no trabalho, e publica o que pode servir a outras equipes.</p>
+        <p><a href="https://fgc-cv.vercel.app" rel="noopener" data-t="sobre.cv">Currículo completo</a></p>
+      </div>
+      <div id="junto">
+        <h2 data-t="junto.titulo">Construir junto</h2>
+        <p data-t="junto.texto">Procuro gente para testar estas ferramentas em produção, contribuir com código e apoiar as que mais fazem falta. Se alguma delas resolve um problema seu, ou se você quer ajudar a levá-la mais longe, fale comigo.</p>
+        <ul class="contatos" id="contatos">
+          <li><span data-t="junto.email">E-mail</span><a data-c="m" href="#">escrevaprofernando [arroba] gmail.com</a></li>
+          <li><span>WhatsApp</span><a data-c="w" href="#" rel="noopener">+55 62 98189-9522</a></li>
+          <li><span>GitHub</span><a href="https://github.com/fernangcortes" rel="noopener">github.com/fernangcortes</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Fernando G. Côrtes</span>
+    <span data-t="pe.feito">Feito à mão, em Goiás.</span>
+  </div>
+</footer>
+
+<script src="/assets/vitrine.js"></script>
+</body>
+</html>

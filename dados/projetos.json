@@ -1,0 +1,618 @@
+{
+  "frentes": [
+    {
+      "id": "capiau",
+      "pt": {
+        "nome": "CapIAu",
+        "intro": "Ferramentas de pós-produção e acervo que rodam no seu computador."
+      },
+      "en": {
+        "nome": "CapIAu",
+        "intro": "Post-production and archive tools that run on your own computer."
+      }
+    },
+    {
+      "id": "set",
+      "pt": {
+        "nome": "No set e ao vivo",
+        "intro": "Para a diária, o estúdio e a transmissão."
+      },
+      "en": {
+        "nome": "On set and live",
+        "intro": "For the shoot day, the studio and the live show."
+      }
+    },
+    {
+      "id": "rede",
+      "pt": {
+        "nome": "Distribuição e rede",
+        "intro": "Para o filme chegar a quem vai ver, e a quem pode ajudar."
+      },
+      "en": {
+        "nome": "Distribution and network",
+        "intro": "So the film reaches its audience, and the people who can help."
+      }
+    },
+    {
+      "id": "radio",
+      "pt": {
+        "nome": "Rádio e acervo do CriaLab",
+        "intro": "Ferramentas feitas para o laboratório de audiovisual da UEG."
+      },
+      "en": {
+        "nome": "Radio and the CriaLab archive",
+        "intro": "Tools made for the audiovisual lab at UEG."
+      }
+    },
+    {
+      "id": "agentes",
+      "pt": {
+        "nome": "Para agentes de IA",
+        "intro": "Skills que ensinam um agente de IA a trabalhar como uma equipe de audiovisual."
+      },
+      "en": {
+        "nome": "For AI agents",
+        "intro": "Skills that teach an AI agent to work like an audiovisual crew."
+      }
+    }
+  ],
+  "projetos": [
+    {
+      "slug": "talho",
+      "repo": "capiau-talho-v03",
+      "nome": "CapIAu Talho",
+      "frente": "capiau",
+      "nivel": "site",
+      "publico": true,
+      "cor": "#c084fc",
+      "licenca": "GPL-3.0",
+      "site": "https://fernangcortes.github.io/capiau-talho-v03/",
+      "pt": {
+        "tag": "Decupagem e pré-edição com IA, no seu computador.",
+        "resumo": "Ilha de pré-edição para documentários e grandes acervos: transcrição, busca semântica, rostos, timeline multipista, áudio e exportação OTIO, XML e EDL. Roda local, sem GPU."
+      },
+      "en": {
+        "tag": "AI logging and pre-editing, on your own computer.",
+        "resumo": "A pre-editing suite for documentaries and large archives: transcription, semantic search, faces, multitrack timeline, audio and OTIO, XML and EDL export. Runs locally, no GPU needed."
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/talho.webp",
+          "pt": "Capa do site do Talho.",
+          "en": "Cover of the Talho site."
+        }
+      ]
+    },
+    {
+      "slug": "capiau-bd",
+      "repo": "capiau-bd",
+      "nome": "CapIAu-bd",
+      "frente": "capiau",
+      "nivel": "pagina",
+      "publico": true,
+      "cor": "#38bdf8",
+      "licenca": "MIT",
+      "pt": {
+        "tag": "Conversão de mídia no botão direito do Windows.",
+        "resumo": "Converte, comprime, recorta, junta em lote, estabiliza e transcreve vídeo, áudio e imagem com dois cliques no Explorer, sem abrir editor e sem decorar comando de terminal.",
+        "estado": "Versão 1.0.0, para Windows 10 e 11.",
+        "recursos": [
+          "76 presets prontos: 33 de vídeo, 22 de áudio, 16 de imagem e 5 de lote, organizados em submenus que você reordena.",
+          "Entra no menu do botão direito sem pedir permissão de administrador.",
+          "Usa a GPU quando há (NVIDIA, Intel ou AMD) e volta para a CPU sozinho quando um filtro exige.",
+          "Vários arquivos selecionados viram uma fila só, numa janela só.",
+          "Effect Lab: crie efeitos com controles deslizantes e prévia de antes e depois, ou descreva em português e deixe o Gemini montar.",
+          "Transcrição com Whisper local, totalmente offline, ou com Gemini ou Soniox."
+        ]
+      },
+      "en": {
+        "tag": "Media conversion from the Windows right-click menu.",
+        "resumo": "Convert, compress, trim, batch-join, stabilise and transcribe video, audio and images in two clicks from Explorer, without opening an editor or memorising terminal commands.",
+        "estado": "Version 1.0.0, for Windows 10 and 11.",
+        "recursos": [
+          "76 ready presets: 33 video, 22 audio, 16 image and 5 batch, in submenus you can rearrange.",
+          "Adds itself to the right-click menu without administrator rights.",
+          "Uses the GPU when there is one (NVIDIA, Intel or AMD) and falls back to the CPU on its own when a filter needs it.",
+          "Several selected files become one queue, in one window.",
+          "Effect Lab: build effects with sliders and a before/after preview, or describe them in plain words and let Gemini build them.",
+          "Transcription with local Whisper, fully offline, or with Gemini or Soniox."
+        ]
+      }
+    },
+    {
+      "slug": "capiaudio",
+      "repo": "CapIAudio",
+      "nome": "CapIAudio",
+      "frente": "capiau",
+      "nivel": "card",
+      "publico": true,
+      "cor": "#fb7185",
+      "demo": "https://cap-i-audio.vercel.app",
+      "pt": {
+        "tag": "Grava áudio com marcações em tempo real e usa IA para transcrever, resumir e achar a claquete."
+      },
+      "en": {
+        "tag": "Records audio with live markers, and uses AI to transcribe, summarise and find the slate."
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/capiaudio.webp",
+          "pt": "Modo Set de Filmagem: claquete digital por voz, marcadores e checklist da diária.",
+          "en": "On-set mode: voice-driven digital slate, markers and the day checklist."
+        }
+      ]
+    },
+    {
+      "slug": "comunicador",
+      "repo": "comunicador",
+      "nome": "Comunicador",
+      "frente": "set",
+      "nivel": "pagina",
+      "publico": true,
+      "cor": "#f2a516",
+      "baixar": "https://github.com/fernangcortes/comunicador/releases/latest/download/comunicador.apk",
+      "pt": {
+        "tag": "Intercom de voz para a equipe de filmagem, no celular que todo mundo já carrega.",
+        "resumo": "Cada pessoa instala o app, entra no canal pelo convite do WhatsApp, põe o fone, trava a tela e fala quando precisa. Funciona com a tela travada, com fone Bluetooth ou botão PTT, com ou sem internet.",
+        "estado": "Versão em teste: o app compila e os servidores estão no ar; falta o teste de campo com celulares de verdade.",
+        "recursos": [
+          "Três jeitos de falar: um toque no botão do fone, transmissão automática quando você fala, ou um botão PTT Bluetooth.",
+          "Prioridade: quando a direção ou a produção fala, as outras vozes abaixam.",
+          "Bipes de rádio no começo e no fim de cada fala, e teste de áudio de 3 segundos antes da diária.",
+          "Voz em Opus: cerca de 25 MB de dados numa diária com 2 horas de fala.",
+          "Em locação sem sinal, um celular vira a central no Wi-Fi do set.",
+          "Canal com senha e voz cifrada."
+        ]
+      },
+      "en": {
+        "tag": "Voice intercom for the film crew, on the phone everyone already carries.",
+        "resumo": "Everyone installs the app, joins the channel from a WhatsApp invite, puts on earbuds, locks the screen and talks when needed. Works with the screen locked, with Bluetooth earbuds or a PTT button, with or without internet.",
+        "estado": "Test version: the app builds and the servers are up; the field test with real phones has not happened yet.",
+        "recursos": [
+          "Three ways to talk: one tap on the earbud button, voice-activated, or a Bluetooth PTT button.",
+          "Priority: when the director or the producer speaks, the other voices duck.",
+          "Radio beeps at the start and end of each call, and a 3-second audio check before the shoot.",
+          "Opus voice: about 25 MB of data for a shoot day with 2 hours of talk.",
+          "On a location with no signal, one phone becomes the hub over the set's Wi-Fi.",
+          "Password-protected channel and encrypted voice."
+        ]
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/comunicador.webp",
+          "pt": "Marca do Comunicador.",
+          "en": "Comunicador brand card."
+        }
+      ]
+    },
+    {
+      "slug": "grava",
+      "repo": "grava",
+      "nome": "Grava",
+      "frente": "set",
+      "nivel": "pagina",
+      "publico": false,
+      "cor": "#ef4444",
+      "pt": {
+        "tag": "Gravador de áudio para Android: abriu, gravou.",
+        "resumo": "Tela escura e um botão vermelho. A gravação não se perde nem se o app for fechado à força. São dois apps do mesmo código: o Grava, simples, e o Grava Studio, com editor e transcrição.",
+        "estado": "Feito e testado em celulares Xiaomi e no emulador. Android 8 ou mais novo. Repositório ainda privado.",
+        "recursos": [
+          "Toque para gravar, ou segure como um rádio comunicador e solte para parar.",
+          "Continua gravando com a tela apagada ou o app fechado, e recupera uma gravação interrompida.",
+          "Arquivo .m4a que abre no Premiere, no PC, no iPhone e no WhatsApp.",
+          "Grava Studio: forma de onda e cortes sem perda de qualidade.",
+          "Grava Studio: transcrição no próprio celular (Whisper ou Vosk) e corte pelo texto, inclusive dos vícios de fala.",
+          "Grava Studio: encurtar silêncios, tirar chiado e normalizar o volume."
+        ]
+      },
+      "en": {
+        "tag": "Audio recorder for Android: open it, it records.",
+        "resumo": "A dark screen and one red button. A recording survives even a force-closed app. Two apps from the same code: Grava, simple, and Grava Studio, with an editor and transcription.",
+        "estado": "Built and tested on Xiaomi phones and the emulator. Android 8 or newer. Repository still private.",
+        "recursos": [
+          "Tap to record, or hold it like a walkie-talkie and let go to stop.",
+          "Keeps recording with the screen off or the app closed, and recovers an interrupted recording.",
+          "An .m4a file that opens in Premiere, on a PC, on an iPhone and in WhatsApp.",
+          "Grava Studio: waveform and lossless cuts.",
+          "Grava Studio: on-phone transcription (Whisper or Vosk) and editing by text, filler words included.",
+          "Grava Studio: shorten silences, remove hiss and normalise loudness."
+        ]
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/grava-gravar.webp",
+          "pt": "Pronto para gravar.",
+          "en": "Ready to record."
+        },
+        {
+          "arq": "/assets/prints/grava-gravando.webp",
+          "pt": "Gravando.",
+          "en": "Recording."
+        },
+        {
+          "arq": "/assets/prints/grava-editor.webp",
+          "pt": "O editor, com a forma de onda e a transcrição.",
+          "en": "The editor, with waveform and transcript."
+        },
+        {
+          "arq": "/assets/prints/grava-lista.webp",
+          "pt": "A lista de gravações.",
+          "en": "The recordings list."
+        }
+      ]
+    },
+    {
+      "slug": "teleprompteria",
+      "repo": "teleprompterIA",
+      "nome": "teleprompterIA",
+      "frente": "set",
+      "nivel": "pagina",
+      "publico": true,
+      "cor": "#34d399",
+      "demo": "https://teleprompteria.vercel.app",
+      "pt": {
+        "tag": "Teleprompter que acompanha a sua voz, com copiloto de IA para o roteiro.",
+        "resumo": "Roda no navegador. Enquanto você fala, o texto rola junto; antes de gravar, um copiloto de IA sugere mudanças no roteiro, parágrafo por parágrafo, e você aceita ou recusa cada uma.",
+        "recursos": [
+          "Rolagem por voz, com tolerância ajustável para não dar saltos.",
+          "Copiloto com Gemini ou DeepSeek: mostra o antes e o depois de cada parágrafo, para aceitar ou recusar.",
+          "Selecione um trecho e peça uma mudança só nele.",
+          "Janela de projeção separada, sincronizada, com espelhamento horizontal e vertical.",
+          "Mentor de palco: um assistente de oratória que comenta a sua fala.",
+          "Curso interativo de 12 lições e atalhos de teclado para tudo."
+        ]
+      },
+      "en": {
+        "tag": "A teleprompter that follows your voice, with an AI copilot for the script.",
+        "resumo": "Runs in the browser. As you speak, the text scrolls with you; before you record, an AI copilot suggests script changes paragraph by paragraph, and you accept or reject each one.",
+        "recursos": [
+          "Voice-driven scrolling, with adjustable tolerance so it doesn't jump.",
+          "Copilot with Gemini or DeepSeek: shows each paragraph before and after, to accept or reject.",
+          "Select a passage and ask for a change to that passage only.",
+          "A separate, synced projection window with horizontal and vertical mirroring.",
+          "Stage mentor: a speaking coach that comments on your delivery.",
+          "A 12-lesson interactive course, and keyboard shortcuts for everything."
+        ]
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/teleprompteria.webp",
+          "pt": "A tela de leitura, com o texto rolando e os controles de velocidade, tamanho e margem.",
+          "en": "The reading screen, with scrolling text and speed, size and margin controls."
+        }
+      ]
+    },
+    {
+      "slug": "omnimix",
+      "repo": "vmix-controller",
+      "nome": "OmniMix",
+      "frente": "set",
+      "nivel": "pagina",
+      "publico": true,
+      "cor": "#60a5fa",
+      "pt": {
+        "tag": "Mesa de controle no navegador para vMix, ATEM e câmeras PTZ.",
+        "resumo": "Reúne numa só tela, aberta em qualquer computador da rede, o controle do vMix, da mesa de corte Blackmagic ATEM, das câmeras robóticas e dos retornos de vídeo. Você desenha a sua própria mesa.",
+        "estado": "Repositório vmix-controller; o projeto passou a se chamar OmniMix.",
+        "recursos": [
+          "Canvas livre: posicione e redimensione botões, títulos e monitores como quiser.",
+          "Tally de programa e preview em tempo real, do vMix e do ATEM.",
+          "Corte híbrido: troca a câmera no vMix e no ATEM ao mesmo tempo.",
+          "Câmeras PTZ Sony VISCA: manche virtual, presets de posição e controle de foco, exposição e balanço de branco.",
+          "Enquadramento por região: segure Ctrl e desenhe o quadro 16:9 em cima da imagem.",
+          "Retornos NDI, RTSP e WebSocket no navegador, e automação por linha do tempo."
+        ],
+        "licencaTexto": "O README declara licença proprietária, de uso interno. O código está visível no GitHub, mas não é aberto."
+      },
+      "en": {
+        "tag": "A browser control desk for vMix, ATEM and PTZ cameras.",
+        "resumo": "Brings into one screen, open on any computer on the network, the control of vMix, the Blackmagic ATEM switcher, robotic cameras and video returns. You design your own desk.",
+        "estado": "Repository vmix-controller; the project is now called OmniMix.",
+        "recursos": [
+          "Free canvas: place and resize buttons, titles and monitors however you like.",
+          "Live program and preview tally from vMix and ATEM.",
+          "Hybrid cut: switches the camera in vMix and on the ATEM at the same time.",
+          "Sony VISCA PTZ cameras: virtual joystick, position presets, focus, exposure and white balance.",
+          "Region framing: hold Ctrl and draw the 16:9 frame over the picture.",
+          "NDI, RTSP and WebSocket returns in the browser, and timeline automation."
+        ],
+        "licencaTexto": "The README states a proprietary, internal-use licence. The code is visible on GitHub, but it is not open source."
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/omnimix.webp",
+          "pt": "Uma mesa montada no canvas: câmeras, overlays, controle PTZ e roteiro. Print sem vMix conectado.",
+          "en": "A desk laid out on the canvas: cameras, overlays, PTZ control and run-down. Captured without vMix connected."
+        }
+      ]
+    },
+    {
+      "slug": "transmissao-kit",
+      "repo": "transmissao-kit",
+      "nome": "transmissao-kit",
+      "frente": "set",
+      "nivel": "card",
+      "publico": false,
+      "cor": "#fb923c",
+      "pt": {
+        "tag": "Do material do evento à transmissão testada: pasta padrão, uma fonte de dados e geradores de preset do vMix, GCs e painel."
+      },
+      "en": {
+        "tag": "From the event's raw material to a tested live show: a standard folder, one data source and generators for the vMix preset, graphics and control panel."
+      }
+    },
+    {
+      "slug": "tela-mais",
+      "repo": "tela-mais",
+      "nome": "tela mAIs",
+      "frente": "rede",
+      "nivel": "pagina",
+      "publico": true,
+      "cor": "#f5c542",
+      "licenca": "BSL-1.1",
+      "deploy": "https://deploy.workers.cloudflare.com/?url=https://github.com/fernangcortes/tela-mais",
+      "pt": {
+        "tag": "Streaming com a sua marca, na sua própria conta Cloudflare.",
+        "resumo": "Uma plataforma de vídeo sob demanda, no estilo das grandes, que cada produtora, escola ou coletivo instala na própria conta, com a própria marca. Site estático, sem framework e sem build.",
+        "estado": "Em construção (marco M6). Ainda não está pronto para produção.",
+        "licencaTexto": "Business Source License 1.1: uso em produção grátis abaixo de R$ 1 milhão por ano de faturamento ou orçamento da organização. Vira Apache-2.0 em 1º de outubro de 2030.",
+        "recursos": [
+          "Botão de instalação na Cloudflare e um assistente que guia identidade, acesso e vídeo.",
+          "Vídeo no Bunny, no Cloudflare Stream ou em qualquer HLS, trocando sem mexer no código.",
+          "Catálogo público, com cadastro ou privado.",
+          "Temas, cores, fontes e textos em português, inglês e espanhol; paleta sem contraste é recusada.",
+          "Home por blocos, coleções e Minha lista para cada espectador.",
+          "Telas de saúde, backup e custos para quem opera."
+        ]
+      },
+      "en": {
+        "tag": "Streaming under your own brand, on your own Cloudflare account.",
+        "resumo": "A video-on-demand platform in the style of the big ones, that each production company, school or collective installs on its own account, with its own brand. Static site, no framework, no build step.",
+        "estado": "Under construction (milestone M6). Not ready for production yet.",
+        "licencaTexto": "Business Source License 1.1: free production use below R$ 1 million a year of the organisation's revenue or budget. Becomes Apache-2.0 on 1 October 2030.",
+        "recursos": [
+          "A Cloudflare install button and a setup assistant for identity, access and video.",
+          "Video on Bunny, Cloudflare Stream or any HLS source, switched without touching code.",
+          "Public, sign-up or private catalogue.",
+          "Themes, colours, fonts and copy in Portuguese, English and Spanish; low-contrast palettes are refused.",
+          "Block-based home page, collections and a My List for each viewer.",
+          "Health, backup and cost screens for whoever runs it."
+        ]
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/tela-mais-alex.webp",
+          "pt": "Portfólio de Alex Soares Fróes, feito com o tela mAIs.",
+          "en": "Alex Soares Fróes's portfolio, built with tela mAIs."
+        },
+        {
+          "arq": "/assets/prints/tela-mais-alex-obras.webp",
+          "pt": "A grade de trabalhos do mesmo portfólio.",
+          "en": "The work grid of the same portfolio."
+        },
+        {
+          "arq": "/assets/prints/tela-mais-goias-tec.webp",
+          "pt": "Goiás Tec +, catálogo de vídeo feito com o tela mAIs.",
+          "en": "Goiás Tec +, a video catalogue built with tela mAIs."
+        }
+      ]
+    },
+    {
+      "slug": "gtmais",
+      "repo": "gtmais",
+      "nome": "gtmais",
+      "frente": "rede",
+      "nivel": "card",
+      "publico": true,
+      "cor": "#4ade80",
+      "pt": {
+        "tag": "Catálogo de vídeo sob demanda sem framework, com busca no que é falado nos vídeos. Feito para os 69 títulos do CriaLab para o Goiás Tec."
+      },
+      "en": {
+        "tag": "A no-framework video-on-demand catalogue that searches what is said inside the videos. Built for CriaLab's 69 titles for Goiás Tec."
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/tela-mais-goias-tec.webp",
+          "pt": "A página inicial do catálogo.",
+          "en": "The catalogue home page."
+        }
+      ]
+    },
+    {
+      "slug": "contatos",
+      "repo": "contatos-inovacao-cinema-audiovisual",
+      "nome": "Contatos de inovação",
+      "frente": "rede",
+      "nivel": "card",
+      "publico": true,
+      "cor": "#f43f5e",
+      "demo": "https://contatos-inovacao-cinema-audiovisua.vercel.app",
+      "pt": {
+        "tag": "Mapa e lista de contatos do ecossistema de inovação em cinema e audiovisual, com textos de abordagem e editais."
+      },
+      "en": {
+        "tag": "Map and list of contacts in the film and audiovisual innovation ecosystem, with outreach templates and open calls."
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/contatos.webp",
+          "pt": "O painel de contatos, com prioridades e filtros.",
+          "en": "The contacts board, with priorities and filters."
+        }
+      ]
+    },
+    {
+      "slug": "radio-ueg-app",
+      "repo": "Radio-UEG-App",
+      "nome": "Rádio UEG",
+      "frente": "radio",
+      "nivel": "card",
+      "publico": true,
+      "cor": "#f7ad1c",
+      "demo": "https://radio-ueg-app.vercel.app",
+      "pt": {
+        "tag": "App da Rádio UEG Educativa."
+      },
+      "en": {
+        "tag": "App for Rádio UEG Educativa, the university's radio station."
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/radio-ueg-app.webp",
+          "pt": "O player ao vivo, com o programa da hora.",
+          "en": "The live player, showing the current show."
+        },
+        {
+          "arq": "/assets/prints/radio-ueg-app-celular.webp",
+          "pt": "A mesma tela no celular.",
+          "en": "The same screen on a phone."
+        }
+      ]
+    },
+    {
+      "slug": "radio-ueg-hub",
+      "repo": "radio-ueg-hub",
+      "nome": "RadioUEG HUB",
+      "frente": "radio",
+      "nivel": "card",
+      "publico": false,
+      "cor": "#e0457b",
+      "pt": {
+        "tag": "Mantém a automação de rádio tocando quando a emissora troca o link do stream: acha o link real e grava num .m3u sempre atualizado."
+      },
+      "en": {
+        "tag": "Keeps radio automation playing when a station changes its stream link: finds the real link and writes it to an always-current .m3u."
+      }
+    },
+    {
+      "slug": "acervo-cartoes",
+      "repo": "acervo-cartoes",
+      "nome": "Cartões do acervo",
+      "frente": "radio",
+      "nivel": "card",
+      "publico": false,
+      "cor": "#5ec4bd",
+      "pt": {
+        "tag": "Onde está cada cartão SD do acervo, com quem, desde quando e se ainda tem material não copiado. Um QR em cada estojo."
+      },
+      "en": {
+        "tag": "Where each SD card in the archive is, who has it, since when, and whether it still holds uncopied footage. A QR code on every case."
+      },
+      "prints": [
+        {
+          "arq": "/assets/prints/acervo-etiquetas.webp",
+          "pt": "Etiquetas com QR code para os cartões.",
+          "en": "QR code labels for the cards."
+        }
+      ]
+    },
+    {
+      "slug": "audiovisual-skills",
+      "repo": "audiovisual-skills",
+      "nome": "Audiovisual Skills",
+      "frente": "agentes",
+      "nivel": "pagina",
+      "publico": true,
+      "cor": "#a3e635",
+      "pt": {
+        "tag": "Uma coleção de skills para quem faz audiovisual com agentes de IA.",
+        "resumo": "Cada skill é um ofício do audiovisual ensinado a um agente de IA: o agente segue o passo a passo com você, do backup do material à legenda e ao vídeo pronto. A ideia é reunir aqui as skills que nascem no meu trabalho.",
+        "estado": "Uma skill já está no repositório; as outras estão em uso e entram aos poucos.",
+        "recursos": [
+          "Formato SKILL.md: funciona no Claude Code, no Google Antigravity e em outros agentes que leem esse formato.",
+          "Instala para todos os projetos ou só para um.",
+          "Cada skill tem passo a passo, scripts e referências na própria pasta."
+        ]
+      },
+      "en": {
+        "tag": "A collection of skills for people who make audiovisual work with AI agents.",
+        "resumo": "Each skill is an audiovisual craft taught to an AI agent: the agent walks through it with you, from backing up the footage to subtitles and the finished video. The idea is to gather here the skills that come out of my own work.",
+        "estado": "One skill is already in the repository; the others are in use and will be added over time.",
+        "recursos": [
+          "SKILL.md format: works in Claude Code, Google Antigravity and other agents that read it.",
+          "Install it for every project or just one.",
+          "Each skill keeps its steps, scripts and references in its own folder."
+        ]
+      },
+      "skills": [
+        {
+          "nome": "loggagem-backup-limpeza",
+          "pronta": true,
+          "pt": "Loggagem do material, backup verificado por SHA-256 e limpeza de duplicatas sem risco de perder arquivo, em Windows, macOS e Linux.",
+          "en": "Logging the footage, SHA-256 verified backup and duplicate clean-up with no risk of losing a file, on Windows, macOS and Linux."
+        },
+        {
+          "nome": "legendas-youtube",
+          "pronta": false,
+          "pt": "Legendas a partir do vídeo, para YouTube e para cinema: transcrição revisada, sincronia conferida na onda de áudio, versão para surdos, traduções e formatos para DCP.",
+          "en": "Subtitles from the video, for YouTube and for cinema: reviewed transcript, sync checked against the waveform, SDH version, translations and DCP formats."
+        },
+        {
+          "nome": "videos-de-app",
+          "pronta": false,
+          "pt": "Vídeos-manual animados de um app, em Remotion: pílulas para celular e vídeo maior, telas em traço de desenho animado, mascote e trilha.",
+          "en": "Animated how-to videos of an app in Remotion: short phone clips and a longer video, cartoon-style screens, a mascot and a soundtrack."
+        },
+        {
+          "nome": "oficina-de-design",
+          "pronta": false,
+          "pt": "Página interativa para escolher e ajustar um design (ícone, marca animada, transição, cartela), com prévias no lugar real.",
+          "en": "An interactive page to choose and tune a design (icon, animated logo, transition, title card), previewed where it will be used."
+        },
+        {
+          "nome": "revisao-de-video",
+          "pronta": false,
+          "pt": "Mesa de Revisão: você marca trechos do vídeo, escreve notas e risca os prints; o agente confere cada nota e devolve um plano de ajustes.",
+          "en": "Review desk: you mark passages, write notes and draw on frames; the agent checks every note and returns a plan of fixes."
+        }
+      ]
+    },
+    {
+      "slug": "videos-de-app",
+      "repo": "videos-de-app",
+      "nome": "videos-de-app",
+      "frente": "agentes",
+      "nivel": "card",
+      "publico": false,
+      "cor": "#22d3ee",
+      "pt": {
+        "tag": "Skill do Claude Code que faz vídeos-manual animados de um app, em Remotion, com telas redesenhadas em traço de desenho animado, mascote e trilha."
+      },
+      "en": {
+        "tag": "A Claude Code skill that makes animated how-to videos of an app in Remotion, with screens redrawn as cartoons, a mascot and a soundtrack."
+      }
+    },
+    {
+      "slug": "skills-design-revisao",
+      "repo": "skills-design-revisao",
+      "nome": "Design e revisão",
+      "frente": "agentes",
+      "nivel": "card",
+      "publico": false,
+      "cor": "#f472b6",
+      "pt": {
+        "tag": "Duas skills: uma oficina para escolher e ajustar um design, e uma mesa de revisão em que você marca trechos e prints do vídeo e o agente devolve um plano de ajustes."
+      },
+      "en": {
+        "tag": "Two skills: a workshop to pick and tune a design, and a review desk where you mark passages and frames of a video and the agent returns a plan of fixes."
+      }
+    },
+    {
+      "slug": "modelos-ia",
+      "repo": "modelos-ia",
+      "nome": "modelos-ia",
+      "frente": "agentes",
+      "nivel": "card",
+      "publico": false,
+      "cor": "#c4b5fd",
+      "pt": {
+        "tag": "Catálogo de modelos de IA por faixa de preço, revisado a cada 30 dias, e skills para escolher o modelo certo para cada tarefa de um programa."
+      },
+      "en": {
+        "tag": "A catalogue of AI models by price band, reviewed every 30 days, and skills to pick the right model for each task in a program."
+      }
+    }
+  ]
+}
