@@ -46,7 +46,8 @@ p { margin: 0 0 14px; max-width: 64ch; }
 
 /* abertura */
 .abre { display: grid; gap: 40px; grid-template-columns: minmax(0, 1fr); align-items: center; }
-@media (min-width: 980px) { .abre { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); } }
+.abre h1 { max-width: 22ch; }
+
 .lead { font-size: clamp(17px, 1.4vw, 20px); color: var(--mute); max-width: 52ch; }
 .botoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
 .btn { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 20px; border-radius: 8px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); background: var(--bg2); }
@@ -56,15 +57,16 @@ p { margin: 0 0 14px; max-width: 64ch; }
 
 /* a timeline da abertura: cada clipe é um projeto */
 .ilha { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 16px 16px 12px; position: relative; overflow: hidden; }
-.regua { display: flex; justify-content: space-between; font: 500 13px var(--body); color: var(--mute); padding: 0 0 8px 128px; }
-.pista { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 8px; align-items: center; margin-bottom: 6px; }
+.regua { display: flex; justify-content: space-between; font: 500 13px var(--body); color: var(--mute); padding: 0 0 8px 198px; }
+.pista { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 8px; align-items: center; margin-bottom: 6px; }
 .pista > span { font: 600 13px var(--body); color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .clipes { display: flex; gap: 3px; height: 42px; }
-.clipe { flex: var(--peso, 1) 1 0; background: color-mix(in srgb, var(--cor) 22%, var(--bg3)); border-left: 3px solid var(--cor); border-radius: 4px; text-decoration: none; display: flex; align-items: center; padding: 0 8px; font: 600 13px var(--body); color: var(--cor); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: background .2s; }
+.clipe { flex: var(--peso, 1) 1 auto; background: color-mix(in srgb, var(--cor) 22%, var(--bg3)); border-left: 3px solid var(--cor); border-radius: 4px; text-decoration: none; display: block; min-width: 0; padding: 0 10px; font: 600 14px/42px var(--body); color: var(--cor); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: background .2s; }
 .clipe:hover { background: color-mix(in srgb, var(--cor) 38%, var(--bg3)); }
 .cabeca { position: absolute; top: 10px; bottom: 10px; left: 62%; width: 2px; background: var(--ink); pointer-events: none; }
 .cabeca::before { content: ""; position: absolute; top: -2px; left: -6px; border: 7px solid transparent; border-top: 9px solid var(--ink); }
-@media (max-width: 560px) { .pista { grid-template-columns: 64px minmax(0, 1fr); } .regua { padding-left: 72px; } .clipe { font-size: 0; padding: 0; } }
+@media (max-width: 760px) { .pista { grid-template-columns: 96px minmax(0, 1fr); } .regua { padding-left: 104px; } .pista > span { white-space: normal; line-height: 1.15; } .clipe { font-size: 12px; padding: 0 6px; } }
+@media (max-width: 520px) { .clipe { font-size: 0; padding: 0; } }
 
 /* frentes e cards */
 .frente { margin-top: 56px; }
