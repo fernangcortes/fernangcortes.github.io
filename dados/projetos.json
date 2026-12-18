@@ -152,7 +152,8 @@
           "pt": "Modo Set de Filmagem: claquete digital por voz, marcadores e checklist da diária.",
           "en": "On-set mode: voice-driven digital slate, markers and the day checklist."
         }
-      ]
+      ],
+      "licenca": "GPL-3.0"
     },
     {
       "slug": "comunicador",
@@ -778,10 +779,10 @@
         {
           "repo": "crialab-inventario-2026",
           "nome": "crialab-inventario-2026",
-          "publico": true,
+          "publico": false,
           "pt": "Ferramentas e roteiro do inventário patrimonial 2026 do CriaLab e da Radioteledifusão UEG.",
           "en": "Tools and guide for the 2026 asset inventory of CriaLab and UEG's broadcasting unit.",
-          "link": "https://2026-virid-five.vercel.app"
+          "site": "https://2026-virid-five.vercel.app"
         },
         {
           "repo": "contratos",
